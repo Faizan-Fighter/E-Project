@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cera's TAC Tiles – Tactile Warning, Directional, Leading Tiles for visually impaired in Pakistan.">
+    <title>TAC Tiles | Visually Challenged Solutions | Cera's Tiles</title>
+
+    <!-- Bootstrap 5 CSS (Same version as Home) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animate -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ── ROOT VARIABLES (Matching Home Page) ── */
+        :root {
+            --primary: #1a3c6e;
+            --accent: #f0a500;
+            --accent-hover: #d4940a;
+            --dark: #0f172a;
+            --light-bg: #f8f9fc;
+            --text-muted: #64748b;
+            --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --card-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+            --tac-yellow: #fbbf24; /* High contrast yellow for TAC */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            overflow-x: hidden;
+            background-color: #fff;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* ── TOP BAR (EXACTLY FROM HOME PAGE) ── */
+        .top-bar {
+            background: var(--primary);
+            color: #fff;
+            font-size: 0.82rem;
+            padding: 8px 0;
+        }
+
+        .top-bar a {
+            color: #fbbf24;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .top-bar a:hover {
+            color: #fff;
+        }
+
+        .top-bar i {
+            color: var(--accent);
+        }
+
+        /* ── NAVBAR (EXACTLY FROM HOME PAGE) ── */
+        .navbar {
+            padding: 12px 0;
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 6px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .navbar-brand img {
+            border-radius: 50%;
+            border: 2px solid var(--accent);
+        }
+
+        .navbar-brand strong {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--primary);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #334155 !important;
+            padding: 8px 14px !important;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            font-size: 0.92rem;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary) !important;
+            background: rgba(26, 60, 110, 0.06);
+        }
+
+        .dropdown-menu {
+            border: none;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+            border-radius: 12px;
+            padding: 8px;
+            margin-top: 8px;
+        }
+
+        .dropdown-item {
+            border-radius: 8px;
+            padding: 10px 16px;
+            font-size: 0.9rem;
+            transition: all 0.2s ease;
+        }
+
+        .dropdown-item:hover {
+            background: var(--light-bg);
+            color: var(--primary);
+            padding-left: 22px;
+        }
+
+        .navbar-toggler {
+            border: 2px solid var(--primary);
+            padding: 6px 10px;
+        }
+
+        .navbar-toggler-icon {
+            width: 1.2em;
+            height: 1.2em;
+        }
+
+        /* ── HERO SECTION (TAC THEME) ── */
+        .tac-hero {
+            background: linear-gradient(rgba(26, 60, 110, 0.85), rgba(15, 23, 42, 0.9)),
+                url('https://picsum.photos/seed/tactile/1920/800') center/cover no-repeat;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero-content-wrap {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--tac-yellow);
+            color: var(--dark);
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 6px 20px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+        }
+
+        .tac-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .tac-hero h1 span {
+            color: var(--tac-yellow);
+        }
+
+        .tac-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        /* ── CARDS SECTION ── */
+        .products-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-tag {
+            color: var(--tac-yellow);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .special-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 100%;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .special-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--card-shadow-hover);
+            border-color: var(--tac-yellow);
+        }
+
+        .img-wrapper {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .special-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .special-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .card-body-custom {
+            padding: 24px;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-title-custom {
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+
+        .card-text-custom {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        /* NEW: Price & Buttons (From Kitchen Page) */
+        .price-tag {
+            font-size: 1.25rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 12px;
+            display: block;
+        }
+        
+        .price-tag span { font-size: 0.9rem; color: #64748b; font-weight: 400; }
+
+        .btn-download {
+            background: transparent;
+            color: var(--tac-yellow);
+            border: 1px solid var(--tac-yellow);
+            padding: 8px 0;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .btn-download:hover {
+            background: var(--tac-yellow);
+            color: var(--dark);
+        }
+
+        .btn-buy-now {
+            background: var(--accent);
+            color: var(--dark);
+            border: none;
+            padding: 10px 0;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-buy-now:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(240, 165, 0, 0.4);
+            color: var(--dark);
+        }
+
+        /* ── FEATURES SECTION ── */
+        .features-section {
+            background: var(--light-bg);
+            padding: 80px 0;
+        }
+
+        .feature-box {
+            background: #fff;
+            padding: 40px 20px;
+            border-radius: 16px;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+            box-shadow: var(--card-shadow);
+        }
+
+        .feature-box:hover {
+            border-color: var(--tac-yellow);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* ── FOOTER (EXACTLY FROM HOME PAGE) ── */
+        .site-footer {
+            background: var(--dark);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .site-footer h5 {
+            color: #fff;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+        }
+
+        .site-footer .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 6px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-right: 8px;
+        }
+
+        .footer-social a:hover {
+            background: var(--accent);
+            color: var(--dark);
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-input {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px 0 0 8px;
+            color: #fff;
+            padding: 12px 16px;
+            font-size: 0.9rem;
+        }
+
+        .footer-input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .footer-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(240, 165, 0, 0.15);
+        }
+
+        .footer-subscribe-btn {
+            background: var(--accent);
+            color: var(--dark);
+            border: none;
+            border-radius: 0 8px 8px 0;
+            padding: 12px 20px;
+            font-weight: 700;
+            font-size: 0.88rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer-subscribe-btn:hover {
+            background: var(--accent-hover);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+            font-size: 0.85rem;
+        }
+
+        /* ── MODAL & TOAST STYLES (From Kitchen Page) ── */
+        .modal-header { background: var(--primary); color: white; }
+        .btn-close { filter: invert(1); }
+        
+        .order-toast {
+            position: fixed; top: 90px; right: 30px; z-index: 9999; background: #fff;
+            border-left: 5px solid #22c55e; padding: 20px 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 8px;
+            display: flex; align-items: center; gap: 15px;
+            transform: translateX(150%); transition: transform 0.4s ease;
+        }
+        
+        .order-toast.show { transform: translateX(0); }
+        .order-toast i { color: #22c55e; font-size: 1.5rem; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .tac-hero h1 {
+                font-size: 2.2rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar (Added - Same as Index) -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <i class="fas fa-phone-alt me-1"></i> <a href="tel:+92 311 3198401">+92 311 3198401</a>
+                <span class="mx-3 opacity-25">|</span>
+                <i class="fas fa-envelope me-1"></i> <a href="mailto:info@cerastiles.pk">faizanirfan2848@gmail.com</a>
+            </div>
+            <div>
+                <i class="fas fa-truck me-1"></i> Free Delivery on Orders Above PKR 50,000
+                <span class="mx-3 opacity-25">|</span>
+                <i class="fas fa-shield-alt me-1"></i> 10-Year Warranty
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar (Same as Home Page) -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top bg-white" id="mainNav">
+        <div class="container-fluid" style="max-width: 1320px;">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/Tile-Title-Img.jfif" alt="Cera's Tiles Logo" width="42" height="42">
+                <strong>Cera's Tiles</strong>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Wall Tiles</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="bathroom wall tiles.html">Bathroom Wall Tiles</a></li>
+                            <li><a class="dropdown-item" href="kitchen wall tiles.html">Kitchen Wall Tiles</a></li>
+                            <li><a class="dropdown-item" href="Living room wall tiles.html">Living Room</a></li>
+                            <li><a class="dropdown-item" href="Bedroom wall tiles.html">Bedroom</a></li>
+                            <li><a class="dropdown-item" href="outdoor-tiles.html">Outdoor Floor</a></li>
+                            <li><a class="dropdown-item" href="commercial spaces -tiles.html">Commercial Spaces Tiles</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Floor Tiles</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="bathroom-floor.html">Bathroom Floor</a></li>
+                            <li><a class="dropdown-item" href="floor-tile-kitchen.html">Kitchen Floor</a></li>
+                            <li><a class="dropdown-item" href="floor-tile-living-room.html">Living Room</a></li>
+                            <li><a class="dropdown-item" href="floor-tile-Commercial.html">Commercial</a></li>
+                             <li><a class="dropdown-item" href="Outdoor-floor-tile.html">Outdoor Floor</a></li>
+                            <li><a class="dropdown-item" href="Bedroom wall tiles.html">Bedroom Floor </a></li>
+                        </ul>
+                    </li>
+                    <!-- Special Tiles Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Special Tiles</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Germ-free-special-tile.html">Germ Free Tiles</a></li>
+                            <li><a class="dropdown-item" href="cool-roof-special-tile.html">Cool Roof Tiles</a></li>
+                            <li><a class="dropdown-item active" href="tac-tiles.html-special.html">TAC Tiles</a></li>
+                            <li><a class="dropdown-item" href="anti-static-tiles-special.html">Anti Static Tiles</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="catalogue.html">E-Catalogue</a></li>
+                    <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+                    <li class="nav-item"><a class="nav-link" href="expert.html">Expert Corner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="tac-hero">
+        <div class="container hero-content-wrap" data-aos="fade-up">
+            <span class="hero-badge">Universal Accessibility</span>
+            <h1>TAC <span>Tiles Collection</span></h1>
+            <p>Tactile Warning & Guiding surfaces for the visually challenged. Compliant, durable, and safe pathways for everyone.</p>
+            <a href="#products" class="btn btn-gold btn-lg px-5 py-3">
+                <i class="fas fa-blind me-2"></i> Explore Range
+            </a>
+        </div>
+    </section>
+
+    <!-- Products Section (8 Cards) -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Tactile Solutions</span>
+                <h2 class="section-title">Tactile Surface Indicators</h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Engineered to guide visually impaired individuals safely through public spaces and transport hubs.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Warning Domes.jpg" alt="Detecta Dome Series">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Detecta Dome Series</h5>
+                            <p class="card-text-custom">Standard blister pattern to warn of hazards like stairs, platform edges, and ramps.</p>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Warning Domes.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Detecta Dome Series', 'PKR 1,200')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/GuidePath Linear Strip.jpg" alt="GuidePath Linear Strip">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">GuidePath Linear Strip</h5>
+                            <p class="card-text-custom">Bar pattern tiles to guide users along a safe path towards an exit or facility.</p>
+                            <span class="price-tag">PKR 1,450 <span>/ sq.ft</span></span>
+                            <a href="Docs/Directional Lines.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('GuidePath Linear Strip', 'PKR 1,450')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/SteelCore Composite Tiles.jpg" alt="SteelCore Composite Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">SteelCore Composite Tiles</h5>
+                            <p class="card-text-custom">Durable stainless steel studs embedded in ceramic for high-traffic heavy duty areas.</p>
+                            <span class="price-tag">PKR 1,800 <span>/ sq.ft</span></span>
+                            <a href="Docs/Integrated Studs.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('SteelCore Composite Tiles', 'PKR 1,800')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/VisiGlow Polymer Units.jpg" alt="VisiGlow Polymer Units">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">VisiGlow Polymer Units</h5>
+                            <p class="card-text-custom">High-visibility polymer tactile units, suitable for indoor malls and offices.</p>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Polymer Inserts.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('VisiGlow Polymer Units', 'PKR 1,100')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/SafYellow Hazard Alert.jpg" alt="SafYellow Hazard Alert">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">SafYellow Hazard Alert</h5>
+                            <p class="card-text-custom">Safety yellow contrast warning tiles for maximum visibility and safety compliance.</p>
+                            <span class="price-tag">PKR 1,350 <span>/ sq.ft</span></span>
+                            <a href="Docs/High Vis Warning.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('SafYellow Hazard Alert', 'PKR 1,350')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Edge Protectors.jpg" alt="RailSafe Edge Protectors">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">RailSafe Edge Protectors</h5>
+                            <p class="card-text-custom">Specifically designed for railway and subway platforms to prevent fall hazards.</p>
+                            <span class="price-tag">PKR 1,600 <span>/ sq.ft</span></span>
+                            <a href="Docs/Platform Edge.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('RailSafe Edge Protectors', 'PKR 1,600')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/StepGuard Tactile Nosing.jpg" alt="StepGuard Tactile Nosing">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">StepGuard Tactile Nosing</h5>
+                            <p class="card-text-custom">Tactile strips integrated into stair edges for step identification and safety.</p>
+                            <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+                            <a href="Docs/Stair Nosing.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('StepGuard Tactile Nosing', 'PKR 1,900')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/NavFlow Custom Systems" alt="NavFlow Custom Systems">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">NavFlow Custom Systems</h5>
+                            <p class="card-text-custom">Customizable layouts to create complex navigation paths in large public complexes.</p>
+                            <span class="price-tag">PKR 2,500 <span>/ sq.ft</span></span>
+                            <a href="Docs/Custom Path Design.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('NavFlow Custom Systems', 'PKR 2,500')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Why Choose TAC?</span>
+                <h2 class="section-title">Safety For Everyone</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-box">
+                        <i class="fas fa-universal-access feature-icon"></i>
+                        <h6 class="fw-bold mb-2">Accessible</h6>
+                        <small class="text-muted">Meets international accessibility standards.</small>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-box">
+                        <i class="fas fa-shoe-prints feature-icon"></i>
+                        <h6 class="fw-bold mb-2">Slip Resistant</h6>
+                        <small class="text-muted">High friction surface for all weather.</small>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-box">
+                        <i class="fas fa-sun feature-icon"></i>
+                        <h6 class="fw-bold mb-2">UV Stable</h6>
+                        <small class="text-muted">Colors won't fade in the sun.</small>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-box">
+                        <i class="fas fa-hard-hat feature-icon"></i>
+                        <h6 class="fw-bold mb-2">Heavy Duty</h6>
+                        <small class="text-muted">Load bearing capacity for traffic.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as Home Page) -->
+    <footer class="site-footer pt-5 pb-2">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Brand -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <img src="images/Tile-Title-Img.jfif" alt="Cera's Logo" width="38" height="38"
+                            style="border-radius:50%; border:2px solid var(--accent);">
+                        <span class="footer-brand">Cera's Tiles</span>
+                    </div>
+                    <p style="font-size:0.9rem; line-height:1.8; margin-bottom:20px;">
+                        Providing accessible and safe tile solutions for public infrastructure and private spaces across Pakistan since 2009.
+                    </p>
+                    <div class="footer-social">
+                      <a href="https://www.facebook.com/share/1CXCven7GR/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/stiletilesceramic?igsh=M2N0Yml6MG9kZXI1" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://whatsapp.com/channel/0029Va4K0PZ5a245NkngBA2M" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://youtube.com/@productsconstruction8243?si=MrHrn2TCBbT2C9J4" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@tilemaster_tm?_r=1&_t=ZS-96XcLUynXmr" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="special-tiles.html">Special Tiles</a></li>
+                        <li><a href="Germ-free-special-tile.html">Germ Free Tiles</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="expert.html">Expert Corner</a></li>
+                        <li><a href="Docs/Cera's Exclusives - Elite Living Room Glossy.pdf"
+                                target="_blank">E-Catalogue</a></li>
+                        <li><a href="contact.html">Get a Quote</a></li>
+                        <li><a href="Privacy-Policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-lg-4 col-md-6">
+                    <h5>Get Updates & Offers</h5>
+                    <p style="font-size:0.88rem; margin-bottom:16px;">Subscribe karein aur paayein exclusive discounts, new designs aur tile tips.</p>
+                    <div class="input-group" id="subscribeForm">
+                        <input type="email" class="footer-input" placeholder="Your email address" id="subscribeEmail"
+                            required>
+                        <button class="footer-subscribe-btn" onclick="handleSubscribe()"><i
+                                class="fas fa-paper-plane"></i></button>
+                    </div>
+                    <div class="mt-4" style="font-size:0.88rem;">
+                        <p class="mb-1" style="color:rgba(255,255,255,0.4);"><i class="fas fa-map-marker-alt me-2"
+                                style="color:var(--accent);"></i>Head Office: Karachi, Pakistan</p>
+                        <p class="mb-1" style="color:rgba(255,255,255,0.4);"><i class="fas fa-phone-alt me-2"
+                                style="color:var(--accent);"></i>+92 311 3198401 </p>
+                        <p class="mb-0" style="color:rgba(255,255,255,0.4);"><i class="fas fa-envelope me-2"
+                                style="color:var(--accent);"></i>faizanirfan2848@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Cera's Tiles Organization. All Rights Reserved. Designed with <i class="fas fa-heart"
+                        style="color:var(--accent);"></i> in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // ── AOS Init ──
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50
+        });
+
+        // ── Navbar Scroll Effect ──
+        const navbar = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // ── MODAL LOGIC (From Kitchen Page) ──
+        const inquiryModal = new bootstrap.Modal(document.getElementById('inquiryModal'));
+        const modalProductName = document.getElementById('modalProductName');
+        const modalProductPrice = document.getElementById('modalProductPrice');
+        const inquiryForm = document.getElementById('inquiryForm');
+        const orderToast = document.getElementById('orderToast');
+
+        // Function to open modal with specific product details
+        function openInquiryModal(name, price) {
+            modalProductName.textContent = name;
+            modalProductPrice.textContent = price + " / sq.ft";
+            inquiryModal.show();
+        }
+
+        // Handle Form Submission
+        inquiryForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Stop page reload
+            
+            // Simulate processing
+            const btn = this.querySelector('button[type="submit"]');
+            const originalText = btn.innerText;
+            btn.innerText = 'Processing...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                // Close Modal
+                inquiryModal.hide();
+                
+                // Reset Form
+                inquiryForm.reset();
+                btn.innerText = originalText;
+                btn.disabled = false;
+
+                // Show Success Toast
+                orderToast.classList.add('show');
+                setTimeout(() => orderToast.classList.remove('show'), 4000);
+            }, 1500);
+        });
+
+        // ── Subscribe Handler (Simple feedback) ──
+        function handleSubscribe() {
+            const email = document.getElementById('subscribeEmail').value.trim();
+            if (!email || !email.includes('@') || !email.includes('.')) {
+                document.getElementById('subscribeEmail').style.borderColor = '#ef4444';
+                setTimeout(() => {
+                    document.getElementById('subscribeEmail').style.borderColor = 'rgba(255,255,255,0.1)';
+                }, 2000);
+                return;
+            }
+            document.getElementById('subscribeEmail').value = '';
+            // Simple feedback toast
+            const btn = document.querySelector('.footer-subscribe-btn');
+            const originalContent = btn.innerHTML;
+            btn.innerHTML = '<i class="fas fa-check"></i>';
+            setTimeout(() => {
+                btn.innerHTML = originalContent;
+            }, 2000);
+        }
+    </script>
+
+    <!-- NEW: Inquiry Modal (Popup) -->
+    <div class="modal fade" id="inquiryModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Buy Now Inquiry</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="alert alert-info d-flex align-items-center p-2">
+                        <i class="fas fa-box-open me-2 fs-5"></i>
+                        <div>
+                            <strong id="modalProductName">Product Name</strong><br>
+                            <small id="modalProductPrice" class="text-muted">Price Info</small>
+                        </div>
+                    </div>
+                    
+                    <form id="inquiryForm">
+                        <input type="hidden" id="selectedProductName">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Full Name</label>
+                            <input type="text" class="form-control" id="customerName" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Phone Number</label>
+                            <input type="tel" class="form-control" id="customerPhone" placeholder="e.g. 0300-1234567" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Delivery Address</label>
+                            <textarea class="form-control" id="customerAddress" rows="2" placeholder="Full Address..." required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Quantity (Sq. Ft)</label>
+                            <input type="number" class="form-control" id="customerQty" placeholder="e.g. 500" min="1" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold" style="background:var(--primary); border:none;">Submit Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW: Order Success Toast -->
+    <div class="order-toast" id="orderToast">
+        <i class="fas fa-check-circle"></i>
+        <div>
+            <h6 class="mb-0 fw-bold">Order Confirmed!</h6>
+            <small class="text-muted">We will contact you shortly.</small>
+        </div>
+    </div>
+</body>
+
+</html>

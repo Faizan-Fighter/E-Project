@@ -1,0 +1,2737 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cera's Special Tiles – Germ Free, Anti Static, Cool Roof, TAC Tiles in Pakistan.">
+    <title>Shop All Tiles | Cera's Tiles Pakistan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a3c6e;
+            --accent: #f0a500;
+            --accent-hover: #d4940a;
+            --dark: #0f172a;
+            --light-bg: #f8f9fc;
+            --text-muted: #64748b;
+            --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --card-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            overflow-x: hidden;
+            background: #fff;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* TOP BAR */
+        .top-bar {
+            background: var(--primary);
+            color: #fff;
+            font-size: 0.82rem;
+            padding: 8px 0;
+        }
+
+        .top-bar a {
+            color: #fbbf24;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color .2s;
+        }
+
+        .top-bar a:hover {
+            color: #fff;
+        }
+
+        .top-bar i {
+            color: var(--accent);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            padding: 12px 0;
+            transition: all .3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 6px 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, .1);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .navbar-brand img {
+            border-radius: 50%;
+            border: 2px solid var(--accent);
+        }
+
+        .navbar-brand strong {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--primary);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #334155 !important;
+            padding: 8px 14px !important;
+            border-radius: 6px;
+            transition: all .3s ease;
+            font-size: 0.92rem;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary) !important;
+            background: rgba(26, 60, 110, .06);
+        }
+
+        .dropdown-menu {
+            border: none;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, .12);
+            border-radius: 12px;
+            padding: 8px;
+            margin-top: 8px;
+        }
+
+        .dropdown-item {
+            border-radius: 8px;
+            padding: 10px 16px;
+            font-size: 0.9rem;
+            transition: all .2s ease;
+        }
+
+        .dropdown-item:hover {
+            background: var(--light-bg);
+            color: var(--primary);
+            padding-left: 22px;
+        }
+
+        .navbar-toggler {
+            border: 2px solid var(--primary);
+            padding: 6px 10px;
+        }
+
+        /* PAGE HEADER */
+        .page-header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            padding: 80px 0 60px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(240, 165, 0, .1);
+        }
+
+        .breadcrumb-custom {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 0 0 15px;
+            gap: 10px;
+            font-size: 0.9rem;
+            justify-content: center;
+        }
+
+        .breadcrumb-custom li {
+            color: rgba(255, 255, 255, .5);
+        }
+
+        .breadcrumb-custom li a {
+            color: rgba(255, 255, 255, .7);
+            text-decoration: none;
+        }
+
+        .breadcrumb-custom li a:hover {
+            color: var(--accent);
+        }
+
+        .breadcrumb-custom li:last-child {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        /* SECTION HEADING */
+        .products-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+
+        .section-tag {
+            color: var(--accent);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--dark);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        @media(max-width:768px) {
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* TILE CARD - UNIFIED */
+        .tile-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all .4s ease;
+            height: 100%;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tile-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--card-shadow-hover);
+            border-color: var(--accent);
+        }
+
+        .tile-card .img-wrapper {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .tile-card .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .6s ease;
+            display: block;
+        }
+
+        .tile-card:hover .img-wrapper img {
+            transform: scale(1.08);
+        }
+
+        .tile-card .card-body-custom {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .tile-card .card-title-custom {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--dark);
+            font-size: 1rem;
+            margin-bottom: 8px;
+            min-height: 2.4em;
+            line-height: 1.3;
+        }
+
+        .tile-card .card-text-custom {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.6;
+            flex-grow: 1;
+            margin-bottom: 12px;
+        }
+
+        .size-badge {
+            background: #f1f5f9;
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 8px;
+            align-self: flex-start;
+        }
+
+        .price-tag {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .price-tag span {
+            font-size: 0.82rem;
+            color: #64748b;
+            font-weight: 400;
+        }
+
+        .btn-download {
+            background: transparent;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.82rem;
+            transition: all .3s ease;
+            width: 100%;
+            margin-bottom: 8px;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+        }
+
+        .btn-download:hover {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn-buy-now {
+            background: var(--accent);
+            color: var(--dark);
+            border: none;
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: all .3s ease;
+            width: 100%;
+            display: block;
+            text-decoration: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn-buy-now:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(240, 165, 0, .4);
+            color: var(--dark);
+        }
+
+        /* SECTION DIVIDER */
+        .section-divider-wrap {
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .divider-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+            margin-bottom: 20px;
+            opacity: .5;
+        }
+
+        /* SPECIAL TILES */
+        .special-tiles-section {
+            padding: 20px 0 80px;
+            background: #fff;
+        }
+
+        .special-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all .4s cubic-bezier(.4, 0, .2, 1);
+            height: 100%;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .special-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--card-shadow-hover);
+            border-color: var(--primary);
+        }
+
+        .special-card .img-wrapper {
+            height: 200px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .special-card .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .6s ease;
+        }
+
+        .special-card:hover .img-wrapper img {
+            transform: scale(1.08);
+        }
+
+        .special-card .card-body-custom {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+            border: none;
+            color: var(--dark);
+            font-weight: 700;
+            padding: 10px 24px;
+            border-radius: 8px;
+            text-transform: uppercase;
+            font-size: 0.82rem;
+            letter-spacing: .5px;
+            transition: all .3s ease;
+            margin-top: auto;
+            display: block;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(240, 165, 0, .3);
+            color: var(--dark);
+        }
+
+        /* FOOTER */
+        .site-footer {
+            background: var(--dark);
+            color: rgba(255, 255, 255, .6);
+            padding-top: 60px;
+            padding-bottom: 20px;
+        }
+
+        .site-footer h5 {
+            color: #fff;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+        }
+
+        .site-footer .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, .5);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all .3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 6px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, .1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, .5);
+            text-decoration: none;
+            transition: all .3s ease;
+            margin-right: 8px;
+        }
+
+        .footer-social a:hover {
+            background: var(--accent);
+            color: var(--dark);
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .footer-input {
+            background: rgba(255, 255, 255, .06);
+            border: 1px solid rgba(255, 255, 255, .1);
+            border-radius: 8px 0 0 8px;
+            color: #fff;
+            padding: 12px 16px;
+            font-size: 0.9rem;
+        }
+
+        .footer-input::placeholder {
+            color: rgba(255, 255, 255, .3);
+        }
+
+        .footer-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(240, 165, 0, .15);
+        }
+
+        .footer-subscribe-btn {
+            background: var(--accent);
+            color: var(--dark);
+            border: none;
+            border-radius: 0 8px 8px 0;
+            padding: 12px 20px;
+            font-weight: 700;
+            font-size: 0.88rem;
+            transition: all .3s ease;
+            cursor: pointer;
+        }
+
+        .footer-subscribe-btn:hover {
+            background: var(--accent-hover);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .06);
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        /* MODAL */
+        .modal-header {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-close {
+            filter: invert(1);
+        }
+
+        /* TOAST */
+        .order-toast {
+            position: fixed;
+            top: 90px;
+            right: 30px;
+            z-index: 9999;
+            background: #fff;
+            border-left: 5px solid #22c55e;
+            padding: 20px 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, .15);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transform: translateX(150%);
+            transition: transform .4s ease;
+        }
+
+        .order-toast.show {
+            transform: translateX(0);
+        }
+
+        .order-toast i {
+            color: #22c55e;
+            font-size: 1.5rem;
+        }
+
+        /* WHATSAPP FLOAT */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 1000;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #25d366;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.7rem;
+            box-shadow: 0 6px 25px rgba(37, 211, 102, .4);
+            text-decoration: none;
+            transition: all .3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: #fff;
+        }
+
+        /* RESPONSIVE OVERRIDES */
+        @media(max-width:576px) {
+            .page-header {
+                padding: 60px 0 40px;
+            }
+
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .products-section {
+                padding: 50px 0;
+            }
+
+            .tile-card .img-wrapper {
+                height: 180px;
+            }
+
+            .special-card .img-wrapper {
+                height: 170px;
+            }
+
+            .top-bar {
+                font-size: 0.75rem;
+            }
+        }
+
+        @media(max-width:400px) {
+            .tile-card .card-title-custom {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <i class="fas fa-phone-alt me-1"></i> <a href="tel:+923113198401">+92 311 3198401</a>
+                <span class="mx-3 opacity-25">|</span>
+                <i class="fas fa-envelope me-1"></i> <a
+                    href="mailto:faizanirfan2848@gmail.com">faizanirfan2848@gmail.com</a>
+            </div>
+            <div>
+                <i class="fas fa-truck me-1"></i> Free Delivery on Orders Above PKR 50,000
+                <span class="mx-3 opacity-25">|</span>
+                <i class="fas fa-shield-alt me-1"></i> 10-Year Warranty
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top bg-white" id="mainNav">
+        <div class="container-fluid" style="max-width:1320px;">
+            <a class="navbar-brand" href="index.html" style="padding-left:4px;">
+                <img src="images/Tile-Title-Img.jfif" alt="Cera's Tiles Logo" width="42" height="42">
+                <strong>Cera's Tiles</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Wall
+                            Tiles</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="bathroom wall tiles.html">Bathroom Wall Tiles</a></li>
+                            <li><a class="dropdown-item" href="kitchen wall tiles.html">Kitchen Wall Tiles</a></li>
+                            <li><a class="dropdown-item" href="Living room wall tiles.html">Living Room</a></li>
+                            <li><a class="dropdown-item" href="Bedroom wall tiles.html">Bedroom</a></li>
+                            <li><a class="dropdown-item" href="outdoor-tiles.html">Outdoor Wall Tiles</a></li>
+                            <li><a class="dropdown-item" href="commercial spaces -tiles.html">Commercial Spaces</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Floor
+                            Tiles</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="bathroom-floor.html">Bathroom Floor</a></li>
+                            <li><a class="dropdown-item" href="floor-tile-kitchen.html">Kitchen Floor</a></li>
+                            <li><a class="dropdown-item" href="floor-tile-living-room.html">Living Room</a></li>
+                            <li><a class="dropdown-item" href="floor-tile-Commercial.html">Commercial</a></li>
+                            <li><a class="dropdown-item" href="Outdoor-floor-tile.html">Outdoor Floor</a></li>
+                            <li><a class="dropdown-item" href="bedroom-floor.html">Bedroom Floor</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Special
+                            Tiles</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Germ-free-special-tile.html">Germ Free Tiles</a></li>
+                            <li><a class="dropdown-item" href="cool-roof-special-tile.html">Cool Roof Tiles</a></li>
+                            <li><a class="dropdown-item" href="tac-tiles.html-special.html">Tac Tiles</a></li>
+                            <li><a class="dropdown-item" href="anti-static-tiles-special.html">Anti Static Tiles</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="Shop-Now.html">Shop Now</a></li>
+                    <li class="nav-item"><a class="nav-link" href="catalogue.html">E-Catalogue</a></li>
+                    <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+                    <li class="nav-item"><a class="nav-link" href="expert.html">Expert Corner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container position-relative" style="z-index:2;">
+            <ul class="breadcrumb-custom">
+                <li><a href="index.html">Home</a></li>
+                <li>/</li>
+                <li>Shop Complete Collection</li>
+            </ul>
+            <h1>Shop All <span style="color:var(--accent);">Tiles</span></h1>
+            <p class="opacity-75 mt-2" style="max-width:700px;margin:0 auto;">Explore our complete range of Premium
+                Floor, Wall, and Advanced Special Tiles.</p>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 1 — BATHROOM FLOOR TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="bathroom-floor">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Bathroom Collection</span>
+                <h2 class="section-title">Bathroom Floor Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Pearl White Gloss Vitrified.jpg"
+                                alt="Pearl White Gloss" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Pearl White Gloss</h5>
+                            <p class="card-text-custom">High gloss stain-resistant tiles perfect for luxury bathroom
+                                floors.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Pearl White Gloss Vitrified','PKR 1,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Rustic Anti-Skid Sandstone.jpg" alt="Rustic Anti-Skid"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Rustic Anti-Skid</h5>
+                            <p class="card-text-custom">Matte finish with excellent grip for wet bathroom floor areas.
+                            </p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Rustic Anti-Skid Sandstone','PKR 950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Hydrophobic Nano Bathroom Tiles.jpg"
+                                alt="Hydrophobic Nano" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Hydrophobic Nano</h5>
+                            <p class="card-text-custom">Advanced water-repellent tiles — water slides off, no mold.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 1,800 <span>/ sq.ft</span></span>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Hydrophobic Nano Bathroom Tiles','PKR 1,800')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Calacatta Gold Marble Look.jpg" alt="Calacatta Gold"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Calacatta Gold</h5>
+                            <p class="card-text-custom">Luxury Italian marble effect with mirror shine for bathrooms.
+                            </p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,200 <span>/ sq.ft</span></span>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Calacatta Gold Marble Look','PKR 2,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Italian Carrara Marble.jpg" alt="Italian Carrara"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Italian Carrara Marble</h5>
+                            <p class="card-text-custom">Classic white marble with grey veining for a timeless luxury
+                                look.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Italian Carrara Marble.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Italian Carrara Marble','PKR 1,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Rustic Anti-Skid Sandstone.jpg" alt="Sandstone Grip"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Sandstone Grip</h5>
+                            <p class="card-text-custom">Natural earthy texture with superior anti-skid properties for
+                                safety.</p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+                            <a href="Docs/Sandstone Grip.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Sandstone Grip','PKR 950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Hydrophobic Nano Bathroom Tiles.jpg"
+                                alt="Hydro-Shield" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Hydro-Shield Tech</h5>
+                            <p class="card-text-custom">Nano-coated surface repels water and prevents stains
+                                effectively.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 1,800 <span>/ sq.ft</span></span>
+                            <a href="Docs/Hydro.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Hydro-Shield Tech','PKR 1,800')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Emerald Onyx Luxury Series.jpg" alt="Emerald Onyx"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Emerald Onyx</h5>
+                            <p class="card-text-custom">Rich translucent green stone effect for high-end bathrooms.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,500 <span>/ sq.ft</span></span>
+                            <a href="Docs/Emerald Onyx.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Emerald Onyx','PKR 2,500')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 2 — KITCHEN FLOOR TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="kitchen-floor" style="background:var(--light-bg);">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Kitchen Collection</span>
+                <h2 class="section-title">Kitchen Floor Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Pearl White Gloss Vitrified Kitchen.jpg"
+                                alt="Arctic White Gloss" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Arctic White Gloss</h5>
+                            <p class="card-text-custom">High-gloss stain-resistant tiles — oil and curry stains wipe off
+                                instantly.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,150 <span>/ sq.ft</span></span>
+                            <a href="Docs/CERA kitchen flor tile.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Arctic White Gloss','PKR 1,150')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/rustic anti kitchen.png" alt="Tuscany Stone Grip"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Tuscany Stone Grip</h5>
+                            <p class="card-text-custom">Matte finish with excellent grip for wet kitchen zones near the
+                                sink.</p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 900 <span>/ sq.ft</span></span>
+                            <a href="Docs/ARCTIC WHITE GLOSS.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Tuscany Stone Grip','PKR 900')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Modren-Kitchen-4k-img.png" alt="Grease-Guard Nano"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Grease-Guard Nano</h5>
+                            <p class="card-text-custom">Advanced nano-coating that repels oil and water for heavy
+                                cooking areas.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 1,750 <span>/ sq.ft</span></span>
+                            <a href="Docs/Grease-Guard Nano.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Grease-Guard Nano','PKR 1,750')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Teak Wood Effect Planks kitchen.jpg"
+                                alt="Rustic Walnut Plank" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Rustic Walnut Plank</h5>
+                            <p class="card-text-custom">Warm wood aesthetics creating a cozy farmhouse-style kitchen
+                                floor.</p>
+                            <span class="size-badge">8×48 inches</span>
+                            <span class="price-tag">PKR 1,450 <span>/ sq.ft</span></span>
+                            <a href="Docs/Rustic Walnut Plank.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Rustic Walnut Plank','PKR 1,450')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Andalusian Moroccan Pattern kitchen.jpg"
+                                alt="Casa Blava Pattern" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Casa Blava Pattern</h5>
+                            <p class="card-text-custom">Artistic anti-glare matte finish tiles for a vibrant kitchen
+                                floor accent.</p>
+                            <span class="size-badge">8×8 inches</span>
+                            <span class="price-tag">PKR 1,300 <span>/ sq.ft</span></span>
+                            <a href="Docs/Casa Blava Pattern.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Casa Blava Pattern','PKR 1,300')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Terrazzo Confetti Blend kitchen.jpg"
+                                alt="Urban Concrete Terrazzo" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Urban Concrete Terrazzo</h5>
+                            <p class="card-text-custom">Modern chip patterns hiding minor kitchen spills and crumbs
+                                effortlessly.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,050 <span>/ sq.ft</span></span>
+                            <a href="Docs/Urban Concrete Terrazzo.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Urban Concrete Terrazzo','PKR 1,050')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Calacatta Gold Marble Look.jpg" alt="Royal Calacatta"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Royal Calacatta</h5>
+                            <p class="card-text-custom">Luxury Italian marble effect for premium modular kitchen floors.
+                            </p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Royal Calacatta.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Royal Calacatta','PKR 2,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Crystal Glass Reflective Tiles kitchen.jpg"
+                                alt="Prism High-Gloss" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Prism High-Gloss</h5>
+                            <p class="card-text-custom">Highly reflective surface making small kitchens look larger and
+                                brighter.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,850 <span>/ sq.ft</span></span>
+                            <a href="Docs/Prism High-Gloss.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Prism High-Gloss','PKR 1,850')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 3 — LIVING ROOM FLOOR TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="living-floor">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Living Room Collection</span>
+                <h2 class="section-title">Living Room Floor Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Pearl White Gloss Vitrified living room.jpg"
+                                alt="Pearl White Gloss" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Pearl White Gloss Vitrified</h5>
+                            <p class="card-text-custom">Bright and spacious glossy tiles perfect for modern living room
+                                floors.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/PEARL WHITE GLOSS VITRIFIED.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Pearl White Gloss Vitrified','PKR 1,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Beige Travertine Natural living room.jpg"
+                                alt="Beige Travertine" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Beige Travertine Natural</h5>
+                            <p class="card-text-custom">Large format seamless stone look for spacious living room
+                                elegance.</p>
+                            <span class="size-badge">24×48 inches</span>
+                            <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+                            <a href="Docs/Beige Travertine Natural.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Beige Travertine Natural','PKR 1,900')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Hexa 3D Geometric Tiles kitchen.jpg"
+                                alt="Hexa 3D Geometric" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Hexa 3D Geometric Tiles</h5>
+                            <p class="card-text-custom">Modern 3D textured tiles creating depth in living room design.
+                            </p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,550 <span>/ sq.ft</span></span>
+                            <a href="Docs/Floor-Tile-9.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Hexa 3D Geometric Tiles','PKR 1,550')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Charcoal Slate Matt Finish lving room.jpg"
+                                alt="Charcoal Slate" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Charcoal Slate Matt Finish</h5>
+                            <p class="card-text-custom">Bold dark slate for a sophisticated industrial living room vibe.
+                            </p>
+                            <span class="size-badge">12×24 inches</span>
+                            <span class="price-tag">PKR 1,300 <span>/ sq.ft</span></span>
+                            <a href="Docs/Charcoal Slate Matt Finish.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Charcoal Slate Matt Finish','PKR 1,300')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Calacatta Gold Marble Look living room.jpg"
+                                alt="Calacatta Gold" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Calacatta Gold Marble Look</h5>
+                            <p class="card-text-custom">Italian marble effect turning your living room into a luxury
+                                space.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/CALACATTA GOLD MARBLE LOOK.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Calacatta Gold Marble Look','PKR 2,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Emerald Onyx Luxury Series living room (2).jpg"
+                                alt="Emerald Onyx Luxury" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Emerald Onyx Luxury Series</h5>
+                            <p class="card-text-custom">Translucent luxury stone effect for a statement living room
+                                floor.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,400 <span>/ sq.ft</span></span>
+                            <a href="Docs/EMERALD ONYX LUXURY SERIES.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Emerald Onyx Luxury Series','PKR 2,400')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Teak Wood Effect Planks living room.jpg"
+                                alt="Teak Wood" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Teak Wood Effect Planks</h5>
+                            <p class="card-text-custom">Warm wooden look bringing cozy elegance to your living room
+                                floor.</p>
+                            <span class="size-badge">8×48 inches</span>
+                            <span class="price-tag">PKR 1,400 <span>/ sq.ft</span></span>
+                            <a href="Docs/TEAK WOOD EFFECT PLANKS.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Teak Wood Effect Planks','PKR 1,400')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Crystal Glass Reflective Tiles (3).jpg"
+                                alt="Crystal Glass Reflective" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Crystal Glass Reflective</h5>
+                            <p class="card-text-custom">Light-reflective glass making compact living rooms feel double
+                                the size.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,750 <span>/ sq.ft</span></span>
+                            <a href="Docs/Crystal Glass Reflective Tiles.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Crystal Glass Reflective Tiles','PKR 1,750')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 4 — COMMERCIAL FLOOR TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="commercial-floor" style="background:var(--light-bg);">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Commercial Collection</span>
+                <h2 class="section-title">Commercial Floor Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Pearl White Gloss Vitrified living room.jpg"
+                                alt="Titanium White" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Titanium White</h5>
+                            <p class="card-text-custom">Heavy-duty gloss finish with zero water absorption for malls and
+                                showrooms.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,300 <span>/ sq.ft</span></span>
+                            <a href="Docs/TITANIUM WHITE.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Titanium White','PKR 1,300')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Rustic Anti-Skid Sandstone living room.jpg"
+                                alt="GripRock Industrial" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">GripRock Industrial</h5>
+                            <p class="card-text-custom">Extra coarse matte surface providing maximum traction in
+                                warehouses.</p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+                            <a href="Docs/GRIPROCK INDUSTRIAL.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('GripRock Industrial','PKR 950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Calacatta Gold Marble Look living room.jpg"
+                                alt="Empire Marble X" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Empire Marble X</h5>
+                            <p class="card-text-custom">High-density marble look suitable for luxury hotel lobbies.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/EMPIRE MARBLE X.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Empire Marble X','PKR 2,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Beige Travertine Natural living room.jpg"
+                                alt="Desert Stone Armor" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Desert Stone Armor</h5>
+                            <p class="card-text-custom">Impact-resistant stone texture for airport terminals and
+                                concourses.</p>
+                            <span class="size-badge">24×48 inches</span>
+                            <span class="price-tag">PKR 2,000 <span>/ sq.ft</span></span>
+                            <a href="Docs/Desert Stone Armor.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Desert Stone Armor','PKR 2,000')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Terrazzo Confetti Blend kitchen.jpg"
+                                alt="Granite Chip Grind" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Granite Chip Grind</h5>
+                            <p class="card-text-custom">Abrasion-resistant composite texture for supermarket aisles.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,050 <span>/ sq.ft</span></span>
+                            <a href="Docs/Granite Chip Grind.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Granite Chip Grind','PKR 1,050')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Crystal Glass Reflective Tiles kitchen.jpg"
+                                alt="Mirror Gloss Pro" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Mirror Gloss Pro</h5>
+                            <p class="card-text-custom">Ultra-reflective polished tiles to brighten up office spaces.
+                            </p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+                            <a href="Docs/MIRROR GLOSS PRO.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Mirror Gloss Pro','PKR 1,900')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Emerald Onyx Luxury Series living room (2).jpg"
+                                alt="Jade Onyx Commercial" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Jade Onyx Commercial</h5>
+                            <p class="card-text-custom">Premium translucent green stone for executive boardrooms.</p>
+                            <span class="size-badge">32×32 inches</span>
+                            <span class="price-tag">PKR 2,500 <span>/ sq.ft</span></span>
+                            <a href="Docs/Jade Onyx Commercial.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Jade Onyx Commercial','PKR 2,500')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Teak Wood Effect Planks living room.jpg"
+                                alt="Hardwood Oak Plank" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Hardwood Oak Plank</h5>
+                            <p class="card-text-custom">Commercial grade wood-look tiles for corporate offices and
+                                retail stores.</p>
+                            <span class="size-badge">8×48 inches</span>
+                            <span class="price-tag">PKR 1,550 <span>/ sq.ft</span></span>
+                            <a href="Docs/Hardwood Oak Plank.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Hardwood Oak Plank','PKR 1,550')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 5 — WALL TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="wall-tiles">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Wall Collection</span>
+                <h2 class="section-title">Wall Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Marble Finish Wall Tiles.jfif"
+                                alt="Marble Finish Wall" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Marble Finish Wall</h5>
+                            <p class="card-text-custom">Luxury marble look for bathrooms & living rooms.</p>
+                            <span class="size-badge">12×24 inches</span>
+                            <span class="price-tag">PKR 1,150 <span>/ sq.ft</span></span>
+                            <a href="Docs/Modern Moroccan Tiles.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Marble Finish Wall Tiles','PKR 1,150')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/kitchen-img.png" alt="Kitchen Ceramic" loading="lazy">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Kitchen Ceramic</h5>
+                            <p class="card-text-custom">Stain-resistant tiles for modern kitchens.</p>
+                            <span class="size-badge">10×15 inches</span>
+                            <span class="price-tag">PKR 850 <span>/ sq.ft</span></span>
+                            <a href="Docs/Kitchen Ceramic Tile.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Kitchen Ceramic Tile','PKR 850')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Bathroom Gloss Tiles.jfif" alt="Bathroom Gloss"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Bathroom Gloss</h5>
+                            <p class="card-text-custom">Waterproof glossy finish for bathrooms.</p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+                            <a href="Docs/BATHROOM GLOSS TILES.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Bathroom Gloss Tiles','PKR 950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Stone Finish Wall Tiles.jfif" alt="Stone Finish Wall"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Stone Finish Wall</h5>
+                            <p class="card-text-custom">Natural stone look for premium interiors.</p>
+                            <span class="size-badge">16×24 inches</span>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/STONE FINISH WALL TILES.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Stone Finish Wall Tiles','PKR 1,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Mosaic Tiles-4K-Img.jfif" alt="Blue Mosaic"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Blue Mosaic</h5>
+                            <p class="card-text-custom">Perfect for swimming pools and designer bathroom walls.</p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 1,250 <span>/ sq.ft</span></span>
+                            <a href="Docs/BLUE MOSAIC TILES.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Blue Mosaic Tiles','PKR 1,250')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Wooden Finish Planks.jfif" alt="Wooden Finish Planks"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Wooden Finish Planks</h5>
+                            <p class="card-text-custom">Gives a warm, rustic look to your bedroom walls.</p>
+                            <span class="size-badge">8×40 inches</span>
+                            <span class="price-tag">PKR 1,550 <span>/ sq.ft</span></span>
+                            <a href="Docs/WOODEN FINISH PLANKS.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Wooden Finish Planks','PKR 1,550')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Geometric 3D Tiles.jfif" alt="Geometric 3D"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Geometric 3D</h5>
+                            <p class="card-text-custom">Modern 3D patterns for living room accent walls.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,650 <span>/ sq.ft</span></span>
+                            <a href="Docs/GEOMETRIC 3D TILES.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Geometric 3D Tiles','PKR 1,650')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Classic Subway Tiles.jfif" alt="Classic Subway"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Classic Subway</h5>
+                            <p class="card-text-custom">The timeless choice for minimalist kitchen backsplashes.</p>
+                            <span class="size-badge">3×6 inches</span>
+                            <span class="price-tag">PKR 900 <span>/ sq.ft</span></span>
+                            <a href="Docs/Classic Subway Tiles.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Classic Subway Tiles','PKR 900')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Glossy Wall Tiles.jfif" alt="Glossy Wall Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Glossy Wall Tiles</h5>
+                            <p class="card-text-custom">High shine finish for elegant interiors.</p>
+                            <span class="size-badge">12×24 inches</span>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Glossy Wall Tiles.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Glossy Wall Tiles','PKR 1,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Matte Wall Tiles.jfif" alt="Matte Wall Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Matte Wall Tiles</h5>
+                            <p class="card-text-custom">Anti-glare matte finish for modern look.</p>
+                            <span class="size-badge">16×24 inches</span>
+                            <span class="price-tag">PKR 1,150 <span>/ sq.ft</span></span>
+                            <a href="Docs/Matte Wall Tiles.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Matte Wall Tiles','PKR 1,150')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Anti-glare matte finish.jfif" alt="Modern Moroccan"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Modern Moroccan</h5>
+                            <p class="card-text-custom">Gives a warm, rustic look to your bedroom walls.</p>
+                            <span class="size-badge">16×24 inches</span>
+                            <span class="price-tag">PKR 1,300 <span>/ sq.ft</span></span>
+                            <a href="Docs/Modern Moroccan Tiles.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Modern Moroccan Tiles','PKR 1,300')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/Multi-color Terrazzo.jfif" alt="Multi-color Terrazzo"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Multi-color Terrazzo</h5>
+                            <p class="card-text-custom">Trendy speckled design for creative workspaces.</p>
+                            <span class="size-badge">16×16 inches</span>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Multi.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Multi-color Terrazzo','PKR 1,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 6 — BEDROOM WALL TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="bedroom-wall" style="background:var(--light-bg);">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Bedroom Collection</span>
+                <h2 class="section-title">Bedroom Wall Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-wolfart-17792938.jpg"
+                                alt="Distressed Arctic White" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Distressed Arctic White Brick</h5>
+                            <p class="card-text-custom">Painted white bricks with a rough, weathered texture for
+                                Scandinavian-style bedroom.</p>
+                            <span class="size-badge">2.25×8 inches</span>
+                            <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+                            <a href="Docs/Arctic_White_Brick_Full_Specifications.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Distressed Arctic White Brick Veneer','PKR 950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-6434635.jpg"
+                                alt="Desert Gold Stone Veneer" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Desert Gold Stone Veneer</h5>
+                            <p class="card-text-custom">Rugged, hand-cut golden sandstone blocks adding raw organic
+                                warmth to bedroom walls.</p>
+                            <span class="size-badge">3×9 inches</span>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Desert_Gold_Stone_Full_Specifications.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Desert Gold Textured Stone Veneer','PKR 1,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-6580369.jpg"
+                                alt="Midnight Veined Slate" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Midnight Veined Slate</h5>
+                            <p class="card-text-custom">Rich charcoal tiles with organic white veining as a
+                                high-contrast backdrop behind bed.</p>
+                            <span class="size-badge">12×24 inches</span>
+                            <span class="price-tag">PKR 1,850 <span>/ sq.ft</span></span>
+                            <a href="Docs/Midnight_Veined_Slate_Specifications.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Midnight Veined Slate Tiles','PKR 1,850')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-6480209.jpg" alt="Silver Travertine"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Silver Travertine Slate</h5>
+                            <p class="card-text-custom">Horizontal vein-cut travertine slabs with wavy, ocean-like
+                                pattern for serene bedroom.</p>
+                            <span class="size-badge">12×24 inches</span>
+                            <span class="price-tag">PKR 1,750 <span>/ sq.ft</span></span>
+                            <a href="Docs/Silver_Travertine_Full_Specifications.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Silver Travertine Slate Wall','PKR 1,750')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-ranamatloob567-34818802.jpg"
+                                alt="Black Marble Porcelain" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Black Marble-Style Porcelain</h5>
+                            <p class="card-text-custom">Bold, high-contrast feature surface with dramatic golden veining
+                                for ultra-modern luxury.</p>
+                            <span class="size-badge">4×8 feet</span>
+                            <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+                            <a href="Docs/Black_Marble_Slabs_Full_Details.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Black Marble-Style Porcelain Slabs','PKR 1,900')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-6444257.jpg"
+                                alt="Fabric-Texture Wall" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Fabric-Texture Wall Tiles</h5>
+                            <p class="card-text-custom">Textured porcelain tiles mimicking weave of linen or denim
+                                fabric.</p>
+                            <span class="size-badge">24×24 inches</span>
+                            <span class="price-tag">PKR 1,400 <span>/ sq.ft</span></span>
+                            <a href="Docs/Fabric_Texture_Tile_Specifications.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Fabric-Texture Wall Tiles','PKR 1,400')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-6489098.jpg"
+                                alt="Wood-Plank Porcelain" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Wood-Plank Porcelain Tiles</h5>
+                            <p class="card-text-custom">Durable porcelain planks with realistic wood-grain texture and
+                                superior scratch resistance.</p>
+                            <span class="size-badge">8×40 inches</span>
+                            <span class="price-tag">PKR 1,600 <span>/ sq.ft</span></span>
+                            <a href="Docs/Wood_Plank_Porcelain_Tile_Specs.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Wood-Plank Porcelain Tiles','PKR 1,600')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-haddy-hartono-2151624647-34887633.jpg"
+                                alt="Off-White Glossy" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Off-White Glossy Wall</h5>
+                            <p class="card-text-custom">High-gloss pure off-white porcelain tiles reflecting light to
+                                make room feel spacious.</p>
+                            <span class="size-badge">12×24 inches</span>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Off_White_Glossy_Tile_Specifications.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Off-White Glossy Wall Tiles','PKR 1,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 7 — KITCHEN WALL TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="products-section" id="kitchen-wall">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Kitchen Wall Collection</span>
+                <h2 class="section-title">Kitchen Wall Tiles</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-marina-zvada-844583049-27689684.jpg"
+                                alt="Handcrafted Glossy White" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Handcrafted Glossy White</h5>
+                            <p class="card-text-custom">Textured Zellige-style white tiles with a high-gloss finish for
+                                an artisanal look.</p>
+                            <span class="size-badge">5×5 inches</span>
+                            <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+                            <a href="Docs/Handcrafted_White_Square_Tiles_Detail.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Handcrafted-Look Glossy White Tiles','PKR 950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-7005466.jpg"
+                                alt="Metallic Brick Mosaic" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Metallic Brick Mosaic</h5>
+                            <p class="card-text-custom">A sophisticated blend of glass and stone-look brick tiles with
+                                metallic industrial finish.</p>
+                            <span class="size-badge">12×12 inches</span>
+                            <span class="price-tag">PKR 1,300 <span>/ sq.ft</span></span>
+                            <a href="Docs/Metallic_Brick_Mosaic_Tiles_Detail.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Metallic Brick Mosaic Tiles','PKR 1,300')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-ron-lach-10568023.jpg"
+                                alt="White Herringbone Subway" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">White Herringbone Subway</h5>
+                            <p class="card-text-custom">Classic white subway tiles arranged in a stylish herringbone
+                                pattern for modern backsplash.</p>
+                            <span class="size-badge">3×6 inches</span>
+                            <span class="price-tag">PKR 1,150 <span>/ sq.ft</span></span>
+                            <a href="Docs/White_Herringbone_Subway_Tiles_Detail.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('White Herringbone Subway Tiles','PKR 1,150')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-alex-tyson-919593032-19991820.jpg"
+                                alt="Moroccan Patchwork" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Moroccan Patchwork</h5>
+                            <p class="card-text-custom">A vibrant mix of Mediterranean-inspired motifs creating an
+                                artistic bold focal point.</p>
+                            <span class="size-badge">8×8 inches</span>
+                            <span class="price-tag">PKR 1,400 <span>/ sq.ft</span></span>
+                            <a href="Docs/Moroccan_Patchwork_Tiles_v2.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Moroccan Patterned Patchwork Tiles','PKR 1,400')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-cottonbro-5990708.jpg"
+                                alt="Glossy White Honeycomb" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Glossy White Honeycomb</h5>
+                            <p class="card-text-custom">Sleek geometric hexagon tiles with high-gloss finish adding
+                                modern depth and light.</p>
+                            <span class="size-badge">4×4 inches</span>
+                            <span class="price-tag">PKR 1,050 <span>/ sq.ft</span></span>
+                            <a href="Docs/White_Honeycomb_Hexagon_Tiles_v2.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Glossy White Honeycomb Tiles','PKR 1,050')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-leticia-alvares-1805702-36178819.jpg"
+                                alt="Vintage Floral Ceramic" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Vintage Floral Ceramic</h5>
+                            <p class="card-text-custom">Classic cream tiles with delicate orange floral motifs for warm
+                                nostalgic kitchen.</p>
+                            <span class="size-badge">6×6 inches</span>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Vintage_Floral_Tiles_v2.docx" class="btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Vintage Floral Ceramic Tiles','PKR 1,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-artbovich-7173670.jpg"
+                                alt="Multi-Color Geometric Triangle" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Multi-Color Geometric Triangle</h5>
+                            <p class="card-text-custom">Vibrant triangular ceramic tiles in mixed colors creating a bold
+                                artistic backsplash.</p>
+                            <span class="size-badge">4×4 inches</span>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Multi_Color_Triangle_Tiles_Detail.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Multi-Color Geometric Triangle Tiles','PKR 1,200')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tile-card">
+                        <div class="img-wrapper"><img src="images/pexels-huy-phan-316220-30386980.jpg"
+                                alt="Olive Cream Checkerboard" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Olive & Cream Checkerboard</h5>
+                            <p class="card-text-custom">Timeless alternating matte tiles in sage and cream for cozy
+                                cottage-core aesthetic.</p>
+                            <span class="size-badge">6×6 inches</span>
+                            <span class="price-tag">PKR 1,250 <span>/ sq.ft</span></span>
+                            <a href="Docs/Olive_Cream_Checkerboard_Tiles_Detail.docx" class="btn-download"
+                                target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Olive & Cream Checkerboard Tiles','PKR 1,250')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     DIVIDER — SPECIAL TILES
+══════════════════════════════════════════════════════════════════ -->
+    <div class="section-divider-wrap">
+        <div class="container">
+            <div class="divider-line"></div>
+            <span style="color:var(--primary);font-weight:700;letter-spacing:2px;text-transform:uppercase;">Next
+                Generation Technology</span>
+            <h2 style="font-size:2.2rem;color:var(--dark);font-family:'Playfair Display',serif;margin-top:10px;">Special
+                Tiles Collection</h2>
+            <p class="text-muted mt-3">Engineered for the future of architecture with advanced functional properties.
+            </p>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+     SECTION 8 — SPECIAL TILES
+══════════════════════════════════════════════════════════════════ -->
+    <section class="special-tiles-section" id="special-tiles">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Germ Free Tiles.jfif" alt="Germ Free Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Germ Free Tiles</h5>
+                            <p class="card-text-custom">Silver-ion infused anti-bacterial protection. Ideal for
+                                healthcare & food zones.</p>
+                            <a href="Docs/Germ-Free.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Anti Static Tiles.jfif" alt="Anti Static Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Anti Static Tiles</h5>
+                            <p class="card-text-custom">ESD protection for data centers, labs & electronics
+                                manufacturing.</p>
+                            <a href="Docs/Anti-Static.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Cool Roof Tiles.jfif" alt="Cool Roof Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Cool Roof Tiles</h5>
+                            <p class="card-text-custom">High solar reflectance. Reduces cooling costs up to 35%.</p>
+                            <a href="Docs/Cool-Roof.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/TAC Tiles.jfif" alt="TAC Tiles" loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">TAC Tiles</h5>
+                            <p class="card-text-custom">Tactile warning & guiding tiles for universal accessibility.</p>
+                            <a href="Docs/TAC-Tiles.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Self-Cleaning Tiles.jfif" alt="Self-Cleaning Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Self-Cleaning Tiles</h5>
+                            <p class="card-text-custom">Photocatalytic technology. Rain + sunlight = clean surface.</p>
+                            <a href="Docs/Self-Cleaning.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Acoustic Tiles.jfif" alt="Acoustic Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Acoustic Tiles</h5>
+                            <p class="card-text-custom">Noise reduction up to 42dB. Perfect for offices & auditoriums.
+                            </p>
+                            <a href="Docs/Acoustic.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Luminous Tiles.jfif" alt="Luminous Tiles"
+                                loading="lazy"></div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Luminous Tiles</h5>
+                            <p class="card-text-custom">Glow-in-dark safety tiles for emergency exits & pathways.</p>
+                            <a href="Docs/Luminous.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper"><img src="images/Solar Tiles.jfif" alt="Solar Tiles" loading="lazy">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Solar Tiles</h5>
+                            <p class="card-text-custom">Integrated photovoltaic tiles. Power meets beauty.</p>
+                            <a href="Docs/Solar.docx" class="btn btn-gold">Download Brochure</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Silver Ion Gloss.jpg" alt="Silver Ion Gloss">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Silver Ion Gloss</h5>
+              <p class="card-text-custom">High-gloss finish with 24/7 active antibacterial protection. Ideal for living
+                rooms.</p>
+              <span class="size-badge">32x32 inches</span>
+              <span class="price-tag">PKR 2,200 <span>/ sq.ft</span></span>
+              <a href="Docs/Silver Ion Gloss.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Silver Ion Gloss', 'PKR 2,200')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+<div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Kitchen Hygiene.jpg" alt="Kitchen Hygiene Tiles">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Kitchen Hygiene</h5>
+              <p class="card-text-custom">Oil & stain resistant surface that repels germs. Perfect for food preparation
+                areas.</p>
+              <span class="size-badge">24x24 inches</span>
+              <span class="price-tag">PKR 1,850 <span>/ sq.ft</span></span>
+              <a href="Docs/Kitchen Hygiene.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Kitchen Hygiene', 'PKR 1,850')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Hospital Grade.jpg" alt="Hospital Grade">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Hospital Grade</h5>
+              <p class="card-text-custom">ISO certified anti-bacterial matte tiles for clinics, wards, and operation
+                theaters.</p>
+              <span class="size-badge">24x48 inches</span>
+              <span class="price-tag">PKR 2,500 <span>/ sq.ft</span></span>
+              <a href="Docs/Hospital Grade.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Hospital Grade', 'PKR 2,500')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Kids Room Safe.jpg" alt="Kids Room Safe">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Kids Room Safe</h5>
+              <p class="card-text-custom">Non-toxic, germ-fighting tiles to keep your little ones safe from infections.
+              </p>
+              <span class="size-badge">12x24 inches</span>
+              <span class="price-tag">PKR 1,600 <span>/ sq.ft</span></span>
+              <a href="Docs/Kids Room Safe.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Kids Room Safe', 'PKR 1,600')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Bathroom Anti-Fungal.jpg" alt="Bathroom Anti-Fungal">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Bathroom Anti-Fungal</h5>
+              <p class="card-text-custom">Prevents mold and mildew growth in wet areas, keeping bathrooms sterile.</p>
+              <span class="size-badge">16x16 inches</span>
+              <span class="price-tag">PKR 1,450 <span>/ sq.ft</span></span>
+              <a href="Docs/Bathroom Anti-Fungal.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Bathroom Anti-Fungal', 'PKR 1,450')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Commercial Clean.jpg" alt="Commercial Clean">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Commercial Clean</h5>
+              <p class="card-text-custom">Heavy-duty antibacterial flooring for schools, offices, and public spaces.</p>
+              <span class="size-badge">32x32 inches</span>
+              <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+              <a href="Docs/Commercial Clean.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Commercial Clean', 'PKR 1,900')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Scratch Resist Germ.jpg" alt="Scratch Resist">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Scratch Resist Germ</h5>
+              <p class="card-text-custom">No scratches mean no hiding places for bacteria. Easy to clean and maintain.
+              </p>
+              <span class="size-badge">24x24 inches</span>
+              <span class="price-tag">PKR 2,100 <span>/ sq.ft</span></span>
+              <a href="Docs/Scratch Resist Germ.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Scratch Resist Germ', 'PKR 2,100')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="special-card">
+            <div class="img-wrapper">
+              <img src="images/Lab Sterile.jpg" alt="Lab Sterile">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Lab Sterile</h5>
+              <p class="card-text-custom">Chemical resistant and 99.9% germ free surface for pharmaceutical labs.</p>
+              <span class="size-badge">24x48 inches</span>
+              <span class="price-tag">PKR 2,650 <span>/ sq.ft</span></span>
+              <a href="Docs/Lab Sterile.docx" class="btn btn-download" target="_blank"><i
+                  class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Lab Sterile', 'PKR 2,650')"><i
+                  class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Solar Shield White.jpg" alt="Solar Shield White">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Solar Shield White</h5>
+                            <p class="card-text-custom">Maximum solar reflectance index (SRI). The ultimate choice for
+                                flat roofs and terraces.</p>
+                            <span class="price-tag">PKR 1,850 <span>/ sq.ft</span></span>
+                            <a href="Docs/Solar Shield White.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Solar Shield White', 'PKR 1,850')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Frost Grey Slate.jpg" alt="Frost Grey Slate">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Frost Grey Slate</h5>
+                            <p class="card-text-custom">Aesthetic grey look with heat-rejecting properties. Perfect for
+                                modern urban homes.</p>
+                            <span class="price-tag">PKR 1,650 <span>/ sq.ft</span></span>
+                            <a href="Docs/Frost Grey Slate.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Frost Grey Slate', 'PKR 1,650')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+ <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Arctic Sky Glaze.jpg" alt="Arctic Sky Glaze">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Arctic Sky Glaze</h5>
+                            <p class="card-text-custom">Refreshing blue tones that reflect UV rays while adding a
+                                vibrant look to the roof.</p>
+                            <span class="price-tag">PKR 1,750 <span>/ sq.ft</span></span>
+                            <a href="Docs/Arctic Sky Glaze.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Arctic Sky Glaze', 'PKR 1,750')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Albedo Ivory Matt.jpg" alt="Albedo Ivory Matt">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Albedo Ivory Matt</h5>
+                            <p class="card-text-custom">Non-glare ivory surface that keeps the roof cool and reduces eye
+                                strain.</p>
+                            <span class="price-tag">PKR 1,550 <span>/ sq.ft</span></span>
+                            <a href="Docs/Albedo Ivory Matt.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Albedo Ivory Matt', 'PKR 1,550')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Therma Cool Terracotta.jpg" alt="Luna Pearl Shine">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Luna Pearl Shine</h5>
+                            <p class="card-text-custom">Subtle sheen finish with high thermal emissivity to release
+                                absorbed heat quickly.</p>
+                            <span class="price-tag">PKR 1,950 <span>/ sq.ft</span></span>
+                            <a href="Docs/Luna Pearl Shine.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Luna Pearl Shine', 'PKR 1,950')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Therma Cool Terracotta" alt="Therma Cool Terracotta">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Therma Cool Terracotta</h5>
+                            <p class="card-text-custom">Traditional terracotta look engineered with modern cooling
+                                technology.</p>
+                            <span class="price-tag">PKR 1,600 <span>/ sq.ft</span></span>
+                            <a href="Docs/Therma Cool Terracotta.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now"
+                                onclick="openInquiryModal('Therma Cool Terracotta', 'PKR 1,600')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Midnight Slate Pro.jpg" alt="Midnight Slate Pro">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Midnight Slate Pro</h5>
+                            <p class="card-text-custom">Dark slate aesthetics with special coating to prevent heat
+                                absorption.</p>
+                            <span class="price-tag">PKR 2,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Midnight Slate Pro.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Midnight Slate Pro', 'PKR 2,100')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Eco Guard Polished.jpg" alt="Eco Guard Polished">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Eco Guard Polished</h5>
+                            <p class="card-text-custom">Double-layer polished vitrified tiles designed for extreme
+                                weather conditions.</p>
+                            <span class="price-tag">PKR 2,300 <span>/ sq.ft</span></span>
+                            <a href="Docs/Eco Guard Polished.docx" class="btn btn-download" target="_blank"><i
+                                    class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Eco Guard Polished', 'PKR 2,300')"><i
+                                    class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Warning Domes.jpg" alt="Detecta Dome Series">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Detecta Dome Series</h5>
+                            <p class="card-text-custom">Standard blister pattern to warn of hazards like stairs, platform edges, and ramps.</p>
+                            <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Warning Domes.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Detecta Dome Series', 'PKR 1,200')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/GuidePath Linear Strip.jpg" alt="GuidePath Linear Strip">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">GuidePath Linear Strip</h5>
+                            <p class="card-text-custom">Bar pattern tiles to guide users along a safe path towards an exit or facility.</p>
+                            <span class="price-tag">PKR 1,450 <span>/ sq.ft</span></span>
+                            <a href="Docs/Directional Lines.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('GuidePath Linear Strip', 'PKR 1,450')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/SteelCore Composite Tiles.jpg" alt="SteelCore Composite Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">SteelCore Composite Tiles</h5>
+                            <p class="card-text-custom">Durable stainless steel studs embedded in ceramic for high-traffic heavy duty areas.</p>
+                            <span class="price-tag">PKR 1,800 <span>/ sq.ft</span></span>
+                            <a href="Docs/Integrated Studs.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('SteelCore Composite Tiles', 'PKR 1,800')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/VisiGlow Polymer Units.jpg" alt="VisiGlow Polymer Units">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">VisiGlow Polymer Units</h5>
+                            <p class="card-text-custom">High-visibility polymer tactile units, suitable for indoor malls and offices.</p>
+                            <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Polymer Inserts.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('VisiGlow Polymer Units', 'PKR 1,100')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/SafYellow Hazard Alert.jpg" alt="SafYellow Hazard Alert">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">SafYellow Hazard Alert</h5>
+                            <p class="card-text-custom">Safety yellow contrast warning tiles for maximum visibility and safety compliance.</p>
+                            <span class="price-tag">PKR 1,350 <span>/ sq.ft</span></span>
+                            <a href="Docs/High Vis Warning.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('SafYellow Hazard Alert', 'PKR 1,350')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Edge Protectors.jpg" alt="RailSafe Edge Protectors">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">RailSafe Edge Protectors</h5>
+                            <p class="card-text-custom">Specifically designed for railway and subway platforms to prevent fall hazards.</p>
+                            <span class="price-tag">PKR 1,600 <span>/ sq.ft</span></span>
+                            <a href="Docs/Platform Edge.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('RailSafe Edge Protectors', 'PKR 1,600')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/StepGuard Tactile Nosing.jpg" alt="StepGuard Tactile Nosing">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">StepGuard Tactile Nosing</h5>
+                            <p class="card-text-custom">Tactile strips integrated into stair edges for step identification and safety.</p>
+                            <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+                            <a href="Docs/Stair Nosing.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('StepGuard Tactile Nosing', 'PKR 1,900')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+ <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/NavFlow Custom Systems" alt="NavFlow Custom Systems">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">NavFlow Custom Systems</h5>
+                            <p class="card-text-custom">Customizable layouts to create complex navigation paths in large public complexes.</p>
+                            <span class="price-tag">PKR 2,500 <span>/ sq.ft</span></span>
+                            <a href="Docs/Custom Path Design.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('NavFlow Custom Systems', 'PKR 2,500')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <!-- Using specific seed to ensure image loads -->
+                            <img src="images/NavFlow Custom Systems.jpg" alt="Static Dissipative Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Static Dissipative</h5>
+                            <p class="card-text-custom">Controls discharge speed. Ideal for electronic assembly and handling areas.</p>
+                            <span class="size-badge">24x24 inches</span>
+                            <span class="price-tag">PKR 2,400 <span>/ sq.ft</span></span>
+                            <a href="Docs/Static Dissipative.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Static Dissipative', 'PKR 2,400')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Conductive Tiles.jpg" alt="Conductive Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Conductive Tiles</h5>
+                            <p class="card-text-custom">Low resistance for rapid grounding. Essential for explosives handling.</p>
+                            <span class="size-badge">24x24 inches</span>
+                            <span class="price-tag">PKR 2,600 <span>/ sq.ft</span></span>
+                            <a href="Docs/Conductive Tiles.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Conductive Tiles', 'PKR 2,600')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Heavy Duty ESD.jpg" alt="Heavy Duty ESD Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Heavy Duty ESD</h5>
+                            <p class="card-text-custom">High traffic resistance with permanent anti-static properties.</p>
+                            <span class="size-badge">32x32 inches</span>
+                            <span class="price-tag">PKR 2,800 <span>/ sq.ft</span></span>
+                            <a href="Docs/Heavy Duty ESD.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Heavy Duty ESD', 'PKR 2,800')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Homogenous Vinyl.jpg" alt="Homogenous ESD Vinyl">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Homogenous Vinyl</h5>
+                            <p class="card-text-custom">Seamless ESD protection. No waxing required, easy maintenance.</p>
+                            <span class="size-badge">12x12 inches</span>
+                            <span class="price-tag">PKR 2,200 <span>/ sq.ft</span></span>
+                            <a href="Docs/Homogenous Vinyl.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Homogenous Vinyl', 'PKR 2,200')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Raised Access Floor.jpg" alt="Raised Access Floor Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Raised Access Floor</h5>
+                            <p class="card-text-custom">Conceal cabling easily. Perfect for modern data centers.</p>
+                            <span class="size-badge">24x48 inches</span>
+                            <span class="price-tag">PKR 3,100 <span>/ sq.ft</span></span>
+                            <a href="Docs/Raised Access Floor.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Raised Access Floor', 'PKR 3,100')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/ESD Carpet Tiles.jpg" alt="ESD Carpet Tiles">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">ESD Carpet Tiles</h5>
+                            <p class="card-text-custom">Static control with acoustic comfort. Great for offices.</p>
+                            <span class="size-badge">24x24 inches</span>
+                            <span class="price-tag">PKR 2,500 <span>/ sq.ft</span></span>
+                            <a href="Docs/ESD Carpet Tiles.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('ESD Carpet Tiles', 'PKR 2,500')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+   <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Oxygen Barrier.jpg" alt="Oxygen Barrier ESD">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Oxygen Barrier</h5>
+                            <p class="card-text-custom">Prevents static spark in sensitive oxygen-rich environments.</p>
+                            <span class="size-badge">32x32 inches</span>
+                            <span class="price-tag">PKR 3,500 <span>/ sq.ft</span></span>
+                            <a href="Docs/Oxygen Barrier.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Oxygen Barrier', 'PKR 3,500')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="special-card">
+                        <div class="img-wrapper">
+                            <img src="images/Calcium Sulphate.jpg" alt="ESD Raised Floor Panels">
+                        </div>
+                        <div class="card-body-custom">
+                            <h5 class="card-title-custom">Calcium Sulphate</h5>
+                            <p class="card-text-custom">Superior load-bearing capacity with fire resistance.</p>
+                            <span class="size-badge">24x48 inches</span>
+                            <span class="price-tag">PKR 3,800 <span>/ sq.ft</span></span>
+                            <a href="Docs/Calcium Sulphate.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+                            <button class="btn-buy-now" onclick="openInquiryModal('Calcium Sulphate', 'PKR 3,800')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer pt-5 pb-2">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <img src="images/Tile-Title-Img.jfif" alt="Cera's Logo" width="38" height="38"
+                            style="border-radius:50%;border:2px solid var(--accent);">
+                        <span class="footer-brand">Cera's Tiles</span>
+                    </div>
+                    <p style="font-size:0.9rem;line-height:1.8;margin-bottom:20px;">Premium ceramic and vitrified tiles
+                        manufacturer delivering quality and elegance across Pakistan since 2009.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/share/1CXCven7GR/" target="_blank" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/stiletilesceramic?igsh=M2N0Yml6MG9kZXI1" target="_blank"
+                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://whatsapp.com/channel/0029Va4K0PZ5a245NkngBA2M" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="https://youtube.com/@productsconstruction8243?si=MrHrn2TCBbT2C9J4" target="_blank"
+                            aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@tilemaster_tm?_r=1&_t=ZS-96XcLUynXmr" target="_blank"
+                            aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="wall-tiles.html">Wall Tiles</a></li>
+                        <li><a href="floor-tiles.html">Floor Tiles</a></li>
+                        <li><a href="special-tiles.html">Special Tiles</a></li>
+                        <li><a href="compare.html">Compare</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="expert.html">Expert Corner</a></li>
+                        <li><a href="catalogue.html">E-Catalogue</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="Privacy-Policy.html">Privacy Policy</a></li>
+                        <li><a href="Terms-&-Conditions.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5>Get Updates & Offers</h5>
+                    <p style="font-size:0.88rem;margin-bottom:16px;">Subscribe and get exclusive discounts, new designs,
+                        and tile tips.</p>
+                    <div class="input-group">
+                        <input type="email" class="footer-input flex-grow-1" placeholder="Your email address"
+                            id="subscribeEmail">
+                        <button class="footer-subscribe-btn" onclick="handleSubscribe()"><i
+                                class="fas fa-paper-plane"></i></button>
+                    </div>
+                    <div class="mt-4" style="font-size:0.88rem;">
+                        <p class="mb-1" style="color:rgba(255,255,255,0.4);"><i class="fas fa-map-marker-alt me-2"
+                                style="color:var(--accent);"></i>Head Office: Karachi, Pakistan</p>
+                        <p class="mb-1" style="color:rgba(255,255,255,0.4);"><i class="fas fa-phone-alt me-2"
+                                style="color:var(--accent);"></i>+92 311 3198401</p>
+                        <p class="mb-0" style="color:rgba(255,255,255,0.4);"><i class="fas fa-envelope me-2"
+                                style="color:var(--accent);"></i>faizanirfan2848@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Cera's Tiles Organization. All Rights Reserved. Designed with <i class="fas fa-heart"
+                        style="color:var(--accent);"></i> in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/923113198401" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Inquiry Modal -->
+    <div class="modal fade" id="inquiryModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Buy Now Inquiry</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="alert alert-info d-flex align-items-center p-2 mb-3">
+                        <i class="fas fa-box-open me-2 fs-5"></i>
+                        <div>
+                            <strong id="modalProductName">Product Name</strong><br>
+                            <small id="modalProductPrice" class="text-muted">Price Info</small>
+                        </div>
+                    </div>
+                    <form id="inquiryForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Full Name</label>
+                            <input type="text" class="form-control" id="customerName" placeholder="Enter your name"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Phone Number</label>
+                            <input type="tel" class="form-control" id="customerPhone" placeholder="e.g. 0300-1234567"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Delivery Address</label>
+                            <textarea class="form-control" id="customerAddress" rows="2" placeholder="Full Address..."
+                                required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Quantity (Sq. Ft)</label>
+                            <input type="number" class="form-control" id="customerQty" placeholder="e.g. 500" min="1"
+                                required>
+                        </div>
+                        <button type="submit" class="btn w-100 fw-bold"
+                            style="background:var(--primary);color:#fff;border:none;padding:12px;">Submit
+                            Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="order-toast" id="orderToast">
+        <i class="fas fa-check-circle"></i>
+        <div>
+            <h6 class="mb-0 fw-bold">Order Confirmed!</h6>
+            <small class="text-muted">We will contact you shortly.</small>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 60 });
+
+        const navbar = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        const inquiryModal = new bootstrap.Modal(document.getElementById('inquiryModal'));
+        const orderToast = document.getElementById('orderToast');
+
+        function openInquiryModal(name, price) {
+            document.getElementById('modalProductName').textContent = name;
+            document.getElementById('modalProductPrice').textContent = price + " / sq.ft";
+            inquiryModal.show();
+        }
+
+        document.getElementById('inquiryForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            btn.textContent = 'Processing...';
+            btn.disabled = true;
+            setTimeout(() => {
+                inquiryModal.hide();
+                this.reset();
+                btn.textContent = 'Submit Inquiry';
+                btn.disabled = false;
+                orderToast.classList.add('show');
+                setTimeout(() => orderToast.classList.remove('show'), 4000);
+            }, 1500);
+        });
+
+        function handleSubscribe() {
+            const email = document.getElementById('subscribeEmail').value.trim();
+            if (!email || !email.includes('@')) { alert('Please enter a valid email.'); return; }
+            alert('Subscribed Successfully!');
+            document.getElementById('subscribeEmail').value = '';
+        }
+    </script>
+</body>
+
+</html>

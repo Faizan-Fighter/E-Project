@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Cera's premium living room floor tiles — marble, wood, vitrified, large format & more. Free samples across Pakistan.">
+  <title>Living Room Floor Tiles | Cera's Tiles Pakistan</title>
+
+  <!-- Bootstrap 5 CSS (Using CDN for standalone functionality, can be swapped to local) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome 6 (Using CDN for standalone functionality) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- AOS Animation Library (For Product Grid) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    /* ── 1. CUSTOM FONTS (System Fallbacks from Home Page) ── */
+    @font-face {
+      font-family: 'CeraSerif';
+      src: local('Georgia'), local('Times New Roman');
+    }
+    @font-face {
+      font-family: 'CeraSans';
+      src: local('Segoe UI'), local('Roboto'), local('Helvetica'), local('Arial');
+    }
+
+    /* ── 2. ROOT VARIABLES (Home Page Theme) ── */
+    :root {
+      --primary: #1a3c6e;
+      --accent: #f0a500;
+      --accent-hover: #d4940a;
+      --dark: #0f172a;
+      --light-bg: #f8f9fc;
+      --text-muted: #64748b;
+      --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --card-shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'CeraSans', sans-serif;
+      color: #1e293b;
+      overflow-x: hidden;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'CeraSerif', serif;
+    }
+
+    /* ── 3. KEYFRAME ANIMATIONS (From Home Page) ── */
+    
+    /* Fade Up Animation */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Fade In Animation */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Zoom In Animation */
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Slide In Right */
+    @keyframes slideInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Slide In Left */
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Staggered Slide Up for Hero Text */
+    @keyframes slideUpStagger {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating Animation */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Pulse Glow Animation */
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 0 0 rgba(240, 165, 0, 0.4); }
+      70% { box-shadow: 0 0 0 15px rgba(240, 165, 0, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(240, 165, 0, 0); }
+    }
+
+    /* Shimmer Effect */
+    @keyframes shimmer {
+      0% { background-position: -1000px 0; }
+      100% { background-position: 1000px 0; }
+    }
+
+    /* Bounce In */
+    @keyframes bounceIn {
+      0% { opacity: 0; transform: scale(0.3); }
+      50% { opacity: 1; transform: scale(1.05); }
+      70% { opacity: 1; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* ── Utility Classes for Animation ── */
+    .animate-fade-up { opacity: 0; animation: fadeUp 0.8s ease-out forwards; }
+    .animate-fade-in { opacity: 0; animation: fadeIn 0.8s ease-out forwards; }
+    .animate-zoom-in { opacity: 0; animation: zoomIn 0.8s ease-out forwards; }
+    .animate-slide-right { opacity: 0; animation: slideInRight 0.8s ease-out forwards; }
+    .animate-slide-left { opacity: 0; animation: slideInLeft 0.8s ease-out forwards; }
+    
+    .animate-slide-up-stagger { opacity: 0; animation: slideUpStagger 0.8s ease-out forwards; }
+    .animate-float { animation: float 4s ease-in-out infinite; }
+    .animate-pulse-glow { animation: pulseGlow 2s infinite; }
+    .animate-bounce { opacity: 0; animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards; }
+
+    /* Delays */
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    .delay-400 { animation-delay: 0.4s; }
+    .delay-500 { animation-delay: 0.5s; }
+    .delay-600 { animation-delay: 0.6s; }
+
+    /* ── TOP BAR (Home Page Style) ── */
+    .top-bar {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.82rem;
+      padding: 8px 0;
+    }
+    .top-bar a {
+      color: #fbbf24;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .top-bar a:hover { color: #fff; }
+    .top-bar i { color: var(--accent); }
+
+    /* ── NAVBAR (Home Page Style - No "Shop Now") ── */
+    .navbar {
+      padding: 12px 0;
+      transition: all 0.3s ease;
+    }
+    .navbar.scrolled {
+      padding: 6px 0;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .navbar-brand img {
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+    }
+    .navbar-brand strong {
+      font-family: 'CeraSerif', serif;
+      font-size: 1.35rem;
+      color: var(--primary);
+    }
+    .nav-link {
+      font-weight: 500;
+      color: #334155 !important;
+      padding: 8px 14px !important;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      font-size: 0.92rem;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary) !important;
+      background: rgba(26, 60, 110, 0.06);
+    }
+    .dropdown-menu {
+      border: none;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+      border-radius: 12px;
+      padding: 8px;
+      margin-top: 8px;
+    }
+    .dropdown-item {
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+    .dropdown-item:hover {
+      background: var(--light-bg);
+      color: var(--primary);
+      padding-left: 22px;
+    }
+    .navbar-toggler {
+      border: 2px solid var(--primary);
+      padding: 6px 10px;
+    }
+
+    /* ── PAGE HEADER (Product Page Style) ── */
+    .page-header {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+      padding: 80px 0 60px;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: -50px;
+      right: -10%;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: rgba(240, 165, 0, 0.1);
+    }
+    .page-header::after {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      left: -5%;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: rgba(240, 165, 0, 0.05);
+    }
+    .breadcrumb-custom {
+      display: flex;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 15px;
+      gap: 10px;
+      font-size: 0.9rem;
+      justify-content: center;
+    }
+    .breadcrumb-custom li { color: rgba(255,255,255,0.5); }
+    .breadcrumb-custom li a { color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.3s; }
+    .breadcrumb-custom li a:hover { color: var(--accent); }
+    .breadcrumb-custom li:last-child { color: var(--accent); font-weight: 700; }
+
+    /* ── PRODUCTS / TILES GRID (Product Page Style) ── */
+    .products-section {
+      padding: 80px 0;
+      background: #fff;
+    }
+
+    .section-tag {
+      color: var(--accent);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      color: var(--dark);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .tile-card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.4s ease;
+      height: 100%;
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .tile-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--card-shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .img-wrapper {
+      height: 260px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .tile-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .tile-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .card-body-custom {
+      padding: 24px;
+      text-align: center;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-title-custom {
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 12px;
+      font-size: 1.15rem;
+      font-family: 'CeraSerif', serif;
+    }
+
+    .card-text-custom {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 15px;
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+
+    .size-badge {
+      background: #f1f5f9;
+      color: var(--primary);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    /* Price & Button Styling */
+    .price-tag {
+      font-size: 1.25rem;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .price-tag span { font-size: 0.9rem; color: #64748b; font-weight: 400; }
+
+    .btn-download {
+      background: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 8px 0;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      width: 100%;
+      margin-bottom: 8px;
+    }
+    .btn-download:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-buy-now {
+      background: var(--accent);
+      color: var(--dark);
+      border: none;
+      padding: 10px 0;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      width: 100%;
+    }
+    .btn-buy-now:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(240, 165, 0, 0.4);
+      color: var(--dark);
+    }
+
+    /* ── FOOTER (Home Page Style) ── */
+    .site-footer {
+      background: var(--dark);
+      color: rgba(255, 255, 255, 0.6);
+    }
+    .site-footer h5 {
+      color: #fff;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    .site-footer .footer-brand {
+      font-size: 1.5rem;
+      color: #fff;
+      font-weight: 700;
+      font-family: 'CeraSerif', serif;
+    }
+    .footer-links { list-style: none; padding: 0; margin: 0; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.5);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+    .footer-links a:hover { color: var(--accent); padding-left: 6px; }
+    .footer-social a {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.5);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      margin-right: 8px;
+    }
+    .footer-social a:hover {
+      background: var(--accent);
+      color: var(--dark);
+      border-color: var(--accent);
+      transform: translateY(-3px) rotate(360deg);
+    }
+    .footer-input {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px 0 0 8px;
+      color: #fff;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+    }
+    .footer-input::placeholder { color: rgba(255, 255, 255, 0.3); }
+    .footer-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(240, 165, 0, 0.15); }
+    .footer-subscribe-btn {
+      background: var(--accent);
+      color: var(--dark);
+      border: none;
+      border-radius: 0 8px 8px 0;
+      padding: 12px 20px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: all 0.3s ease;
+    }
+    .footer-subscribe-btn:hover { background: var(--accent-hover); }
+    .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.06); padding: 20px 0; margin-top: 50px; }
+    .footer-bottom p { margin: 0; font-size: 0.85rem; }
+
+    /* ── MODAL & TOAST STYLES ── */
+    .modal-header { background: var(--primary); color: white; }
+    .btn-close { filter: invert(1); }
+    
+    .order-toast {
+      position: fixed; top: 90px; right: 30px; z-index: 9999; background: #fff;
+      border-left: 5px solid #22c55e; padding: 20px 25px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.15); border-radius: 8px;
+      display: flex; align-items: center; gap: 15px;
+      transform: translateX(150%); transition: transform 0.4s ease;
+    }
+    .order-toast.show { transform: translateX(0); }
+    .order-toast i { color: #22c55e; font-size: 1.5rem; }
+
+    /* ── WhatsApp Float ── */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 1000;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.7rem;
+      box-shadow: 0 6px 25px rgba(37, 211, 102, 0.4);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: bounceIn 1s ease-out, whatsappPulse 2s infinite;
+    }
+    .whatsapp-float:hover { transform: scale(1.15) rotate(10deg); box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6); color: #fff; }
+    @keyframes whatsappPulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+
+    /* ── Back to Top ── */
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      z-index: 999;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(26, 60, 110, 0.3);
+      cursor: pointer;
+    }
+    .back-to-top.show { opacity: 1; visibility: visible; animation: bounceIn 0.5s ease-out; }
+    .back-to-top:hover { background: var(--accent); color: var(--dark); transform: translateY(-3px); }
+
+    /* ── Subscribe Toast ── */
+    .subscribe-toast {
+      position: fixed;
+      top: 90px;
+      right: 30px;
+      z-index: 2000;
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px 24px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+      border-left: 4px solid #22c55e;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transform: translateX(120%);
+      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .subscribe-toast.show { transform: translateX(0); animation: bounceIn 0.5s ease-out; }
+    .subscribe-toast i { color: #22c55e; font-size: 1.3rem; }
+    .subscribe-toast span { font-size: 0.9rem; font-weight: 500; color: var(--dark); }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+      .page-header h1 { font-size: 2.2rem; }
+      .section-title { font-size: 2rem; }
+    }
+    @media (max-width: 767px) {
+      .page-header h1 { font-size: 1.8rem; }
+      .img-wrapper { height: 200px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Bar (From Home Page) -->
+  <div class="top-bar d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <i class="fas fa-phone-alt me-1"></i> <a href="tel:+92 311 3198401 ">+92 311 3198401 </a>
+        <span class="mx-3 opacity-25">|</span>
+        <i class="fas fa-envelope me-1"></i> <a href="mailto:faizanirfan2848@gmail.com">faizanirfan2848@gmail.com</a>
+      </div>
+      <div>
+        <i class="fas fa-truck me-1"></i> Free Delivery on Orders Above PKR 50,000
+        <span class="mx-3 opacity-25">|</span>
+        <i class="fas fa-shield-alt me-1"></i> 10-Year Warranty
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar (From Home Page - No Shop Now Link) -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top bg-white" id="mainNav">
+    <div class="container-fluid" style="max-width: 1320px;">
+      <a class="navbar-brand" href="index.html" style="padding-left: 4px;">
+        <img src="images/Tile-Title-Img.jfif" alt="Cera's Tiles Logo" width="42" height="42">
+        <strong>Cera's Tiles</strong>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto text-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Wall Tiles</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="bathroom wall tiles.html">Bathroom Wall Tiles</a></li>
+              <li><a class="dropdown-item" href="kitchen wall tiles.html">Kitchen Wall Tiles</a></li>
+              <li><a class="dropdown-item" href="Living room wall tiles.html">Living Room</a></li>
+              <li><a class="dropdown-item" href="Bedroom wall tiles.html">Bedroom</a></li>
+              <li><a class="dropdown-item" href="outdoor-tiles.html">Outdoor wall Tiles</a></li>
+              <li><a class="dropdown-item" href="commercial spaces -tiles.html">Commercial Spaces Tiles</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <!-- Marking Floor Tiles as Active for this page context -->
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Floor Tiles</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="bathroom-floor.html">Bathroom Floor</a></li>
+              <li><a class="dropdown-item" href="floor-tile-kitchen.html">Kitchen Floor</a></li>
+              <li><a class="dropdown-item active" href="floor-tile-living-room.html">Living Room</a></li>
+              <li><a class="dropdown-item" href="floor-tile-Commercial.html">Commercial</a></li>
+              <li><a class="dropdown-item" href="Outdoor-floor-tile.html">Outdoor Floor</a></li>
+              <li><a class="dropdown-item" href="bedroom-floor.html">Bedroom Floor</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Special Tiles</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="Germ-free-special-tile.html">Germ Free Tiles</a></li>
+              <li><a class="dropdown-item" href="cool-roof-special-tile.html">Cool Roof Tiles</a></li>
+              <li><a class="dropdown-item" href="tac-tiles.html-special.html">Tac Tiles</a></li>
+              <li><a class="dropdown-item" href="anti-static-tiles-special.html">Anti Static Tiles</a></li>
+            </ul>
+          </li>
+          <!-- NOTE: Shop Now has been removed from Navbar as requested -->
+          <li class="nav-item"><a class="nav-link" href="catalogue.html">E-Catalogue</a></li>
+          <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+          <li class="nav-item"><a class="nav-link" href="expert.html">Expert Corner</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header (From Product Page) -->
+  <header class="page-header">
+    <div class="container position-relative" style="z-index: 2;">
+      <ul class="breadcrumb-custom animate-fade-up">
+        <li><a href="index.html">Home</a></li>
+        <li>/</li>
+        <li><a href="floor-tiles.html">Floor Tiles</a></li>
+        <li>/</li>
+        <li>Living Room</li>
+      </ul>
+      <h1 class="animate-slide-up-stagger delay-100">Living Room <span style="color: var(--accent);">Floor</span> Tiles</h1>
+      <p class="opacity-75 animate-slide-up-stagger delay-200" style="max-width: 700px; margin: 0 auto;">Elegant • Scratch-Resistant • Large Format Tiles for Stunning Living Spaces</p>
+    </div>
+  </header>
+
+  <!-- Products Section (From Product Page) -->
+  <section class="products-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">Our Collection</span>
+        <h2 class="section-title">Luxury Living Room Flooring</h2>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Tile 1 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Pearl White Gloss Vitrified living room.jpg" alt="Pearl White">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Pearl White Gloss Vitrified</h5>
+              <p class="card-text-custom">Bright and spacious glossy tiles perfect for modern living room floors.</p>
+              <span class="size-badge">24x24 inches</span>
+              <span class="price-tag">PKR 1,100 <span>/ sq.ft</span></span>
+              <a href="Docs/PEARL WHITE GLOSS VITRIFIED.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Pearl White Gloss Vitrified', 'PKR 1,100')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 2 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Rustic Anti-Skid Sandstone living room.jpg" alt="Rustic Sandstone">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Rustic Anti-Skid Sandstone</h5>
+              <p class="card-text-custom">Earthy matte finish for living rooms with kids and pets at home.</p>
+              <span class="size-badge">12x12 inches</span>
+              <span class="price-tag">PKR 850 <span>/ sq.ft</span></span>
+              <a href="Docs/RUSTIC SANDSTONE.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Rustic Anti-Skid Sandstone', 'PKR 850')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 3 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Hydrophobic Nano Floor Tiles living room.jpg" alt="Hydrophobic Nano">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Hydrophobic Nano Floor Tiles</h5>
+              <p class="card-text-custom">Water and stain-repellent nano technology for open-plan living areas.</p>
+              <span class="size-badge">32x32 inches</span>
+              <span class="price-tag">PKR 1,600 <span>/ sq.ft</span></span>
+              <a href="Docs/HYDROPHOBIC NANO FLOOR TILES.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Hydrophobic Nano Floor Tiles', 'PKR 1,600')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 4 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Teak Wood Effect Planks living room.jpg" alt="Teak Wood Effect">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Teak Wood Effect Planks</h5>
+              <p class="card-text-custom">Warm wooden look bringing cozy elegance to your living room floor.</p>
+              <span class="size-badge">8x48 inches</span>
+              <span class="price-tag">PKR 1,400 <span>/ sq.ft</span></span>
+              <a href="Docs/TEAK WOOD EFFECT PLANKS.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Teak Wood Effect Planks', 'PKR 1,400')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 5 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Andalusian Moroccan Pattern kitchen.jpg" alt="Moroccan Pattern">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Andalusian Moroccan Pattern</h5>
+              <p class="card-text-custom">Artistic patterned tiles for a unique living room accent zone.</p>
+              <span class="size-badge">8x8 inches</span>
+              <span class="price-tag">PKR 1,200 <span>/ sq.ft</span></span>
+              <a href="Docs/Andalusia Mosaic.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Andalusian Moroccan Pattern', 'PKR 1,200')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 6 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Terrazzo Confetti Blend kitchen.jpg" alt="Terrazzo Confetti">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Terrazzo Confetti Blend</h5>
+              <p class="card-text-custom">Trendy multi-chip design for contemporary living room interiors.</p>
+              <span class="size-badge">24x24 inches</span>
+              <span class="price-tag">PKR 1,000 <span>/ sq.ft</span></span>
+              <a href="Docs/Terrazzo Confetti Blend.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Terrazzo Confetti Blend', 'PKR 1,000')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 7 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Calacatta Gold Marble Look living room.jpg" alt="Calacatta Gold">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Calacatta Gold Marble Look</h5>
+              <p class="card-text-custom">Italian marble effect turning your living room into a luxury space.</p>
+              <span class="size-badge">32x32 inches</span>
+              <span class="price-tag">PKR 2,100 <span>/ sq.ft</span></span>
+              <a href="Docs/CALACATTA GOLD MARBLE LOOK.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Calacatta Gold Marble Look', 'PKR 2,100')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 8 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Beige Travertine Natural living room.jpg" alt="Beige Travertine">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Beige Travertine Natural</h5>
+              <p class="card-text-custom">Large format seamless stone look for spacious living room elegance.</p>
+              <span class="size-badge">24x48 inches</span>
+              <span class="price-tag">PKR 1,900 <span>/ sq.ft</span></span>
+              <a href="Docs/Beige Travertine Natural.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Beige Travertine Natural', 'PKR 1,900')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 9 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Hexa 3D Geometric Tiles kitchen.jpg" alt="Hexa 3D Geometric">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Hexa 3D Geometric Tiles</h5>
+              <p class="card-text-custom">Modern 3D textured tiles creating depth in living room design.</p>
+              <span class="size-badge">24x24 inches</span>
+              <span class="price-tag">PKR 1,550 <span>/ sq.ft</span></span>
+              <a href="Docs/Floor-Tile-9.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Hexa 3D Geometric Tiles', 'PKR 1,550')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 10 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Charcoal Slate Matt Finish lving room.jpg" alt="Charcoal Slate Matt">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Charcoal Slate Matt Finish</h5>
+              <p class="card-text-custom">Bold dark slate for a sophisticated industrial living room vibe.</p>
+              <span class="size-badge">12x24 inches</span>
+              <span class="price-tag">PKR 1,300 <span>/ sq.ft</span></span>
+              <a href="Docs/Charcoal Slate Matt Finish.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Charcoal Slate Matt Finish', 'PKR 1,300')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 11 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Crystal Glass Reflective Tiles (3).jpg" alt="Crystal Glass Reflective">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Crystal Glass Reflective Tiles</h5>
+              <p class="card-text-custom">Light-reflective glass making compact living rooms feel double the size.</p>
+              <span class="size-badge">24x24 inches</span>
+              <span class="price-tag">PKR 1,750 <span>/ sq.ft</span></span>
+              <a href="Docs/Crystal Glass Reflective Tiles.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Crystal Glass Reflective Tiles', 'PKR 1,750')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 12 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Emerald Onyx Luxury Series living room (2).jpg" alt="Emerald Onyx Luxury">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Emerald Onyx Luxury Series</h5>
+              <p class="card-text-custom">Translucent luxury stone effect for a statement living room floor.</p>
+              <span class="size-badge">32x32 inches</span>
+              <span class="price-tag">PKR 2,400 <span>/ sq.ft</span></span>
+              <a href="Docs/EMERALD ONYX LUXURY SERIES.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Emerald Onyx Luxury Series', 'PKR 2,400')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 13 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Classic Penny Round Mosaic living room.jpg" alt="Penny Round Mosaic">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Classic Penny Round Mosaic</h5>
+              <p class="card-text-custom">Vintage mosaic design for a charming living room accent border.</p>
+              <span class="size-badge">12x12 inches</span>
+              <span class="price-tag">PKR 950 <span>/ sq.ft</span></span>
+              <a href="Docs/CLASSIC PENNY ROUND MOSAIC.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Classic Penny Round Mosaic', 'PKR 950')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 14 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Ocean Fish Scale Blue Mix living room.jpg" alt="Fish Scale Blue">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Ocean Fish Scale Blue Mix</h5>
+              <p class="card-text-custom">Artistic fish scale pattern for a unique living room floor accent.</p>
+              <span class="size-badge">10x10 inches</span>
+              <span class="price-tag">PKR 1,150 <span>/ sq.ft</span></span>
+              <a href="Docs/Ocean Fish Scale Blue Mix.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Ocean Fish Scale Blue Mix', 'PKR 1,150')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tile 15 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="tile-card">
+            <div class="img-wrapper">
+              <img src="images/Metro Subway Gloss White lving room.jpg" alt="Metro Subway Gloss">
+            </div>
+            <div class="card-body-custom">
+              <h5 class="card-title-custom">Metro Subway Gloss White</h5>
+              <p class="card-text-custom">Clean rectangular tiles for a timeless living room floor design.</p>
+              <span class="size-badge">4x12 inches</span>
+              <span class="price-tag">PKR 900 <span>/ sq.ft</span></span>
+              <a href="Docs/Metro Subway Gloss White.docx" class="btn btn-download" target="_blank"><i class="fas fa-download me-1"></i> Download Specs</a>
+              <button class="btn-buy-now" onclick="openInquiryModal('Metro Subway Gloss White', 'PKR 900')"><i class="fas fa-shopping-cart me-1"></i> Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (From Home Page) -->
+  <footer class="site-footer pt-5 pb-2">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand -->
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/Tile-Title-Img.jfif" alt="Cera's Logo" width="38" height="38" style="border-radius:50%; border:2px solid var(--accent);">
+            <span class="footer-brand">Cera's Tiles</span>
+          </div>
+          <p style="font-size:0.9rem; line-height:1.8; margin-bottom:20px;">
+            Premium ceramic and vitrified tiles manufacturer delivering quality and elegance across Pakistan since 2009.
+          </p>
+          <div class="footer-social">
+             <a href="https://www.facebook.com/share/1CXCven7GR/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/stiletilesceramic?igsh=M2N0Yml6MG9kZXI1" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://whatsapp.com/channel/0029Va4K0PZ5a245NkngBA2M" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://youtube.com/@productsconstruction8243?si=MrHrn2TCBbT2C9J4" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@tilemaster_tm?_r=1&_t=ZS-96XcLUynXmr" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="wall-tiles.html">Wall Tiles</a></li>
+            <li><a href="floor-tiles.html">Floor Tiles</a></li>
+            <li><a href="special-tiles.html">Special Tiles</a></li>
+            <li><a href="compare.html">Compare</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="col-lg-2 col-md-6">
+          <h5>Support</h5>
+          <ul class="footer-links">
+            <li><a href="expert.html">Expert Corner</a></li>
+            <li><a href="Docs/Cera's Exclusives - Elite Living Room Glossy.pdf" target="_blank">E-Catalogue</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="Privacy-Policy.html">Privacy Policy</a></li>
+            <li><a href="Terms-&-Conditions.html">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-lg-4 col-md-6">
+          <h5>Get Updates & Offers</h5>
+          <p style="font-size:0.88rem; margin-bottom:16px;">Subscribe and get exclusive discounts, new designs, and tile tips.</p>
+          <div class="input-group" id="subscribeForm">
+            <input type="email" class="footer-input" placeholder="Your email address" id="subscribeEmail" required>
+            <button class="footer-subscribe-btn" onclick="handleSubscribe()"><i class="fas fa-paper-plane"></i></button>
+          </div>
+          <div class="mt-4" style="font-size:0.88rem;">
+            <p class="mb-1" style="color:rgba(255,255,255,0.4);"><i class="fas fa-map-marker-alt me-2" style="color:var(--accent);"></i>Head Office: Karachi, Pakistan</p>
+            <p class="mb-1" style="color:rgba(255,255,255,0.4);"><i class="fas fa-phone-alt me-2" style="color:var(--accent);"></i>+92 311 3198401 </p>
+            <p class="mb-0" style="color:rgba(255,255,255,0.4);"><i class="fas fa-envelope me-2" style="color:var(--accent);"></i>faizanirfan2848@gmail.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Cera's Tiles Organization. All Rights Reserved. Designed with <i class="fas fa-heart" style="color:var(--accent);"></i> in Pakistan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/923113198401?text=Salam!%20I%20want%20to%20know%20about%20Cera's%20Tiles." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Subscribe Toast -->
+  <div class="subscribe-toast" id="subscribeToast">
+    <i class="fas fa-check-circle"></i>
+    <span>Successfully subscribed! 🎉</span>
+  </div>
+
+  <!-- Inquiry Modal (From Product Page) -->
+  <div class="modal fade" id="inquiryModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Buy Now Inquiry</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="alert alert-info d-flex align-items-center p-2">
+            <i class="fas fa-box-open me-2 fs-5"></i>
+            <div>
+              <strong id="modalProductName">Product Name</strong><br>
+              <small id="modalProductPrice" class="text-muted">Price Info</small>
+            </div>
+          </div>
+          
+          <form id="inquiryForm">
+            <input type="hidden" id="selectedProductName">
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Full Name</label>
+              <input type="text" class="form-control" id="customerName" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Phone Number</label>
+              <input type="tel" class="form-control" id="customerPhone" placeholder="e.g. 0300-1234567" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Delivery Address</label>
+              <textarea class="form-control" id="customerAddress" rows="2" placeholder="Full Address..." required></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Quantity (Sq. Ft)</label>
+              <input type="number" class="form-control" id="customerQty" placeholder="e.g. 500" min="1" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 fw-bold" style="background:var(--primary); border:none;">Submit Order</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Success Toast -->
+  <div class="order-toast" id="orderToast">
+    <i class="fas fa-check-circle"></i>
+    <div>
+      <h6 class="mb-0 fw-bold">Order Confirmed!</h6>
+      <small class="text-muted">We will contact you shortly.</small>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    // ── AOS Init ──
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 60
+    });
+
+    // ── Navbar Scroll Effect ──
+    const navbar = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // ── Back to Top ──
+    const backBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      backBtn.classList.toggle('show', window.scrollY > 400);
+    });
+    backBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ── Subscribe Handler (From Home Page) ──
+    function handleSubscribe() {
+      const email = document.getElementById('subscribeEmail').value.trim();
+      if (!email || !email.includes('@') || !email.includes('.')) {
+        document.getElementById('subscribeEmail').style.borderColor = '#ef4444';
+        setTimeout(() => {
+          document.getElementById('subscribeEmail').style.borderColor = 'rgba(255,255,255,0.1)';
+        }, 2000);
+        return;
+      }
+      document.getElementById('subscribeEmail').value = '';
+      const toast = document.getElementById('subscribeToast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3500);
+    }
+
+    document.getElementById('subscribeEmail').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') handleSubscribe();
+    });
+
+    // ── MODAL LOGIC (From Product Page) ──
+    const inquiryModal = new bootstrap.Modal(document.getElementById('inquiryModal'));
+    const modalProductName = document.getElementById('modalProductName');
+    const modalProductPrice = document.getElementById('modalProductPrice');
+    const inquiryForm = document.getElementById('inquiryForm');
+    const orderToast = document.getElementById('orderToast');
+
+    function openInquiryModal(name, price) {
+      modalProductName.textContent = name;
+      modalProductPrice.textContent = price + " / sq.ft";
+      inquiryModal.show();
+    }
+
+    inquiryForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const btn = this.querySelector('button[type="submit"]');
+      const originalText = btn.innerText;
+      btn.innerText = 'Processing...';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        inquiryModal.hide();
+        inquiryForm.reset();
+        btn.innerText = originalText;
+        btn.disabled = false;
+
+        orderToast.classList.add('show');
+        setTimeout(() => orderToast.classList.remove('show'), 4000);
+      }, 1500);
+    });
+  </script>
+</body>
+
+</html>
